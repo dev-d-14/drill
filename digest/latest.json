@@ -1,97 +1,108 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "2026-11-28-1",
+      "id": "2026-11-29-1",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "An ESP32 dev board becomes a retro desk gadget, built with Claude's help",
+      "why": "Clock, radio, games and an accelerometer-driven blackjack mode on one board - the open repo is yours to copy this weekend.",
+      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-11-29-2",
       "tag": "AI",
       "kind": "news",
-      "title": "Merge-aware fine-tuning stops quantization from erasing LoRA updates",
-      "why": "Quantizing a merged LoRA model can wipe out up to 93% of what fine-tuning added - this rounds weights to the release format each step.",
-      "url": "https://arxiv.org/abs/2611.32064",
+      "title": "Small distilled models now beat RL-trained agents at long-term memory",
+      "why": "Separately distilling a memory-writer and a retriever into 3B models beat costlier RL agents on long-context benchmarks.",
+      "url": "https://arxiv.org/abs/2611.30230",
       "source": "arXiv"
     },
     {
-      "id": "2026-11-28-2",
-      "tag": "Tools",
+      "id": "2026-11-29-3",
+      "tag": "Research",
       "kind": "news",
-      "title": "An ESP32 portrait tracks your face with eyes that actually follow you",
-      "why": "A $10 board, a camera and two servos do real-time face tracking at 5fps - open-source, so you could build this in a weekend.",
-      "url": "https://www.xda-developers.com/you-too-can-build-this-esp32-portrait-with-eyes-that-follow-you-around-the-room/",
-      "source": "XDA Developers"
+      "title": "The search trick that halves exponential time also breaks double DES",
+      "why": "Meet-in-the-middle splits 2^n search into two 2^(n/2) halves - the trick behind why doubling a cipher's key didn't double its security.",
+      "url": "https://aicassindra.com/blogs/algorithms/algo_meet_middle.html",
+      "source": "Belgavi.AI Lab"
     },
     {
-      "id": "2026-11-28-3",
+      "id": "2026-11-29-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "Saras lets Claude Code drive a real Raspberry Pi robot over MCP",
-      "why": "An open-source MCP server wires a Pi, ESP32 and LiDAR together - a clean blueprint if you want Claude controlling your own hardware.",
-      "url": "https://github.com/techwithanant/saras_ai_robot_v2",
-      "source": "GitHub (techwithanant)"
+      "title": "A truncated path length let malicious repos run code via submodules",
+      "why": "A submodule's .git file could become a symlink to attacker code - update Git and avoid recursive clones of untrusted repos.",
+      "url": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
+      "source": "The Hacker News"
     },
     {
-      "id": "2026-11-28-4",
+      "id": "2026-11-29-5",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "An Arduino library turns a spare ESP32 or Pico into a USB WiFi dongle",
+      "why": "TinyWifiDongle makes a cheap microcontroller act as a driverless USB WiFi adapter - an easy weekend hack for an old laptop or a Pi.",
+      "url": "https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/",
+      "source": "CNX Software"
+    },
+    {
+      "id": "2026-11-29-6",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A Windows logging driver's own security check becomes the exploit",
+      "why": "SignDrop redirects a protected log's companion file with a symlink, turning a security feature into a SYSTEM-level write anyone can steer.",
+      "url": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
+      "source": "The Hacker News"
+    },
+    {
+      "id": "2026-11-29-7",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Kill a runaway process before it drags your whole machine into OOM hell",
+      "why": "systemd-oomd watches /proc/pressure/memory and kills the worst cgroup early - a few systemctl commands you can try on a test box today.",
+      "url": "https://dev.to/lyraalishaikh/stop-linux-memory-death-spirals-early-practical-systemd-oomd-with-psi-and-cgroup-policy-369j",
+      "source": "DEV Community"
+    },
+    {
+      "id": "2026-11-29-8",
       "tag": "ISB",
       "kind": "news",
-      "title": "A simple breathing pattern blunted stress hormones before a mock interview",
-      "why": "In a trial built around a mock video-panel pitch, box breathing cut heart rate, anxiety and stress hormones - try it in the waiting room.",
-      "url": "https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/",
-      "source": "PsyPost, on McAllister et al. (Comprehensive Psychoneuroendocrinology)"
+      "title": "Telling yourself 'I'm excited' beats telling yourself 'calm down'",
+      "why": "A controlled study found reframing pre-performance nerves as excitement beat trying to relax - try it walking into the interview room.",
+      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=45869",
+      "source": "Journal of Experimental Psychology: General (Brooks, 2014)"
     },
     {
-      "id": "2026-11-28-5",
+      "id": "2026-11-29-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Ice baths ease soreness for days but can blunt your strength gains",
-      "why": "A review pooling 3,210 people found cold immersion after lifting dulls hypertrophy - save it for cardio days, not after leg day.",
-      "url": "https://www.sciencealert.com/giant-study-finds-ice-baths-can-relieve-sore-muscles-but-theres-a-hidden-cost",
-      "source": "ScienceAlert, on Berjisian et al. (Sports Medicine - Open)"
+      "title": "Deep-sleep waves that stop traveling together track memory decline",
+      "why": "Isolated, less-coordinated slow waves lined up with higher brain tau and worse overnight memory - protect sleep quality, not just hours.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261101010556.htm",
+      "source": "ScienceDaily, on Sharon et al. (Nature Neuroscience)"
     },
     {
-      "id": "2026-11-28-6",
+      "id": "2026-11-29-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "Overtraining left mice with disrupted brain dopamine for two days",
-      "why": "Daily double training sessions kept hippocampal dopamine abnormally high 48 hours later in mice - an argument for scheduled deload weeks.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
-      "source": "ScienceDaily, on da Rocha et al. (Neuroscience)"
-    },
-    {
-      "id": "2026-11-28-7",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Small-to-large merging turns tree DP into an O(n log n) trick",
-      "why": "Keep the biggest child's structure and insert only the smaller ones into it - a real differentiator for subtree-merging problems on CF.",
-      "url": "https://codeforces.com/blog/entry/152636",
-      "source": "Codeforces"
-    },
-    {
-      "id": "2026-11-28-8",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A freed memory pointer let guest VMs read host memory on AMD chips",
-      "why": "A missed reset on nested VM restarts let a guest forge page-table mappings into host RAM - now patched, worth knowing how it worked.",
-      "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-      "source": "The Hacker News"
-    },
-    {
-      "id": "2026-11-28-9",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "APT's retry logic let attackers swap verified packages for fake ones",
-      "why": "A malicious mirror could abuse ordinary HTTP retries to run attacker code as root - check your Acquire::Retries setting today.",
-      "url": "https://thehackernews.com/2026/11/debian-and-ubuntu-apt-flaw-lets-mitm.html",
-      "source": "The Hacker News"
-    },
-    {
-      "id": "2026-11-28-10",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "io_uring skips syscalls by sharing two ring buffers with the kernel",
-      "why": "One shared memory region replaces per-call context switches for reads and writes - reach for it next time a service is syscall-bound.",
-      "url": "https://kishorek.dev/writing/io-uring-for-backend-engineers",
-      "source": "Kishore K Sharma's blog"
+      "evidence": "moderate",
+      "title": "An irregular bedtime blunts your recovery signal after hard training",
+      "why": "In a 28-day study, drifting sleep timing worsened heavy training's hit to next-morning HRV - keep bedtime steady after tough sessions.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13642005/",
+      "source": "Frontiers in Physiology (Wang & Wang, 2026)"
     }
-  ]
+  ],
+  "drill": {
+    "q": "Which claim in item 6 is the weakest?",
+    "options": [
+      "SignDrop redirects a file using a symbolic link the attacker controls.",
+      "The resulting file is created with SYSTEM-level permissions.",
+      "This can reliably be turned into full SYSTEM access on a target machine.",
+      "The bug requires Windows Defender enabled and a specific CLFS authentication mode."
+    ],
+    "answer": 2,
+    "why": "Steering the write only gets a SYSTEM-owned file onto an attacker-chosen path - nobody has shown the last step into a full SYSTEM shell, Microsoft hasn't confirmed the bug or assigned a CVE, and one independent tester called it too unreliable for real attacks."
+  }
 }
