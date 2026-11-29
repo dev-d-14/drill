@@ -23,7 +23,7 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Build debug APKs (Drill and Sthira)
+      - name: Build debug APKs (Drill, Sthira and Hisaab)
         run: |
           chmod +x gradlew
           set -o pipefail
@@ -32,8 +32,8 @@ jobs:
             exit 1
           }
 
-      - name: Sthira unit tests
-        run: ./gradlew :sthira:testDebugUnitTest --no-daemon
+      - name: Unit tests
+        run: ./gradlew :sthira:testDebugUnitTest :hisaab:testDebugUnitTest --no-daemon
 
       - name: Keep the APKs as a workflow artifact
         uses: actions/upload-artifact@v4
@@ -42,6 +42,7 @@ jobs:
           path: |
             app/build/outputs/apk/debug/app-debug.apk
             sthira/build/outputs/apk/debug/sthira-debug.apk
+            hisaab/build/outputs/apk/debug/hisaab-debug.apk
 
       - name: Publish to the "latest" release (easy download on the phone)
         env:
@@ -49,5 +50,6 @@ jobs:
         run: |
           cp app/build/outputs/apk/debug/app-debug.apk Drill.apk
           cp sthira/build/outputs/apk/debug/sthira-debug.apk Sthira.apk
+          cp hisaab/build/outputs/apk/debug/hisaab-debug.apk Hisaab.apk
           gh release delete latest --yes --cleanup-tag || true
-          gh release create latest Drill.apk Sthira.apk --title "Latest builds" --notes "Install Drill.apk or Sthira.apk on your phone."
+          gh release create latest Drill.apk Sthira.apk Hisaab.apk --title "Latest builds" --notes "Install Drill.apk, Sthira.apk or Hisaab.apk on your phone."

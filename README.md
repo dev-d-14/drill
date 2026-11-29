@@ -23,3 +23,15 @@ A second app in this repo (`sthira/`), for the day rather than for study: calend
 - **Widget:** a large home-screen stamp showing today, in the same design as the Ashtavakra widget.
 
 Plain Java with no libraries, styled after the Ashtavakra app: deep maroon, cream ink, a halftone sun.
+
+# Hisaab
+
+A third app (`hisaab/`): spending that logs itself. No typing.
+
+- **Where it comes from:** bank debit SMS (every PhonePe UPI payment, whichever bank it's from) and the payment notifications PhonePe and slice post. One payment reported by both is counted once (matched on UPI reference, or on amount within 20 minutes).
+- **First run:** after you allow SMS, it reads the last six months of bank SMS so the ledger starts full.
+- **Categories:** guessed from the merchant (Swiggy → Food, Rapido → Travel, a person's UPI id → People…). Tap a payment to change it; the choice sticks for that merchant from then on and re-files the past ones too.
+- **Not a spend:** paying off slice or a credit card, self-transfers and investments are kept out of the total so nothing is counted twice.
+- **Track only:** monthly total, a per-day average, where it went by category (tap one to filter), and every payment by day. No limits.
+
+Nothing leaves the phone: no internet permission.

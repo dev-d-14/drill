@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A rupee sign on a ledger page. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#16352A"
+        android:pathData="M34,30h40v48h-40z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D4AE55"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,41h22M43,49h22M45,41c13,0 13,16 0,16h-2l18,13" />
+</vector>
