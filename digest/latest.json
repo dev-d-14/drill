@@ -1,108 +1,97 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "id": "2026-11-29-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "An ESP32 dev board becomes a retro desk gadget, built with Claude's help",
-      "why": "Clock, radio, games and an accelerometer-driven blackjack mode on one board - the open repo is yours to copy this weekend.",
-      "url": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-11-29-2",
+      "id": "2026-11-30-1",
       "tag": "AI",
       "kind": "news",
-      "title": "Small distilled models now beat RL-trained agents at long-term memory",
-      "why": "Separately distilling a memory-writer and a retriever into 3B models beat costlier RL agents on long-context benchmarks.",
-      "url": "https://arxiv.org/abs/2611.30230",
+      "title": "Agent memory that grades itself after use, not at write time",
+      "why": "MEMOIR scores a memory only after it helps an answer, then merges old ones under a verified check - training-free, no retraining needed.",
+      "url": "https://arxiv.org/abs/2611.07631",
       "source": "arXiv"
     },
     {
-      "id": "2026-11-29-3",
+      "id": "2026-11-30-2",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "An ESP32 swaps TLS for the leaner Noise protocol to save RAM",
+      "why": "A Noise_NK handshake used 9.4 KB of RAM against TLS's 23.6 KB on the same chip, with the same anti-tamper and anti-replay guarantees.",
+      "url": "https://hackaday.com/2026/11/27/esp32-remote-access-done-light/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-11-30-3",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "One laser diode measures its own reflections down to nanometers",
+      "why": "No separate detector needed - the diode senses its own light, and an ML model untangles the noisy mode-hopping to keep readings usable.",
+      "url": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-11-30-4",
       "tag": "Research",
       "kind": "news",
-      "title": "The search trick that halves exponential time also breaks double DES",
-      "why": "Meet-in-the-middle splits 2^n search into two 2^(n/2) halves - the trick behind why doubling a cipher's key didn't double its security.",
-      "url": "https://aicassindra.com/blogs/algorithms/algo_meet_middle.html",
-      "source": "Belgavi.AI Lab"
+      "title": "A 256-character password let anyone log in as root on Alpine Linux",
+      "why": "musl's hash function fails on long passwords, returning the same symbol used for 'no password set' - two error codes colliding badly.",
+      "url": "https://www.helpnetsecurity.com/2026/11/06/openssh-sshole-cve-2026-123158-exploitation/",
+      "source": "Help Net Security"
     },
     {
-      "id": "2026-11-29-4",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A truncated path length let malicious repos run code via submodules",
-      "why": "A submodule's .git file could become a symlink to attacker code - update Git and avoid recursive clones of untrusted repos.",
-      "url": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
-      "source": "The Hacker News"
-    },
-    {
-      "id": "2026-11-29-5",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "An Arduino library turns a spare ESP32 or Pico into a USB WiFi dongle",
-      "why": "TinyWifiDongle makes a cheap microcontroller act as a driverless USB WiFi adapter - an easy weekend hack for an old laptop or a Pi.",
-      "url": "https://www.cnx-software.com/2026/11/24/tinywifidongle-arduino-library-turns-esp32-s3-and-raspberry-pi-pico-2-w-boards-into-usb-wifi-adapters/",
-      "source": "CNX Software"
-    },
-    {
-      "id": "2026-11-29-6",
+      "id": "2026-11-30-5",
       "tag": "Research",
       "kind": "news",
-      "title": "A Windows logging driver's own security check becomes the exploit",
-      "why": "SignDrop redirects a protected log's companion file with a symlink, turning a security feature into a SYSTEM-level write anyone can steer.",
-      "url": "https://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
-      "source": "The Hacker News"
+      "title": "Persistent segment trees let you query any past version of an array",
+      "why": "Each update rewrites only the O(log n) nodes on one path and reuses the rest - the trick behind a string of CF, IOI and APIO problems.",
+      "url": "https://usaco.guide/adv/persistent",
+      "source": "USACO Guide"
     },
     {
-      "id": "2026-11-29-7",
+      "id": "2026-11-30-6",
       "tag": "Tools",
       "kind": "news",
-      "title": "Kill a runaway process before it drags your whole machine into OOM hell",
-      "why": "systemd-oomd watches /proc/pressure/memory and kills the worst cgroup early - a few systemctl commands you can try on a test box today.",
-      "url": "https://dev.to/lyraalishaikh/stop-linux-memory-death-spirals-early-practical-systemd-oomd-with-psi-and-cgroup-policy-369j",
+      "title": "Stop losing a crash's evidence: let systemd keep the core dump",
+      "why": "coredumpctl list then debug hands you a full backtrace of exactly where a program died - one apt install away, usable right now.",
+      "url": "https://dev.to/lyraalishaikh/stop-losing-crash-evidence-practical-systemd-coredump-and-coredumpctl-on-linux-4dnn",
       "source": "DEV Community"
     },
     {
-      "id": "2026-11-29-8",
+      "id": "2026-11-30-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A stacked memory cell chases DRAM density without the refresh tax",
+      "why": "Z2RAM's two-transistor cell reads stored charge without erasing it, chasing SRAM speed at DRAM density - still unstable in the lab.",
+      "url": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-11-30-8",
       "tag": "ISB",
       "kind": "news",
-      "title": "Telling yourself 'I'm excited' beats telling yourself 'calm down'",
-      "why": "A controlled study found reframing pre-performance nerves as excitement beat trying to relax - try it walking into the interview room.",
-      "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=45869",
-      "source": "Journal of Experimental Psychology: General (Brooks, 2014)"
+      "title": "Call yourself by name instead of 'I' when the nerves spike",
+      "why": "Brain scans found silently using your own name in self-talk lowers emotional reactivity with no extra effort - try it pre-interview.",
+      "url": "https://msutoday.msu.edu/news/2017/07/talking-to-yourself-in-the-third-person-can-help-you-control-stressful-emotions",
+      "source": "Michigan State University / Kross & Moser labs"
     },
     {
-      "id": "2026-11-29-9",
+      "id": "2026-11-30-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Deep-sleep waves that stop traveling together track memory decline",
-      "why": "Isolated, less-coordinated slow waves lined up with higher brain tau and worse overnight memory - protect sleep quality, not just hours.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261101010556.htm",
-      "source": "ScienceDaily, on Sharon et al. (Nature Neuroscience)"
+      "title": "Cortisol made emotionally striking pictures stick better overnight",
+      "why": "A placebo-controlled trial found cortisol tightens emotion-memory brain coupling - tie new material to what feels personally high-stakes.",
+      "url": "https://www.sciencedaily.com/releases/2026/10/261014015517.htm",
+      "source": "Science Advances (Huang et al., via Yale/ScienceDaily)"
     },
     {
-      "id": "2026-11-29-10",
+      "id": "2026-11-30-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "An irregular bedtime blunts your recovery signal after hard training",
-      "why": "In a 28-day study, drifting sleep timing worsened heavy training's hit to next-morning HRV - keep bedtime steady after tough sessions.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13642005/",
-      "source": "Frontiers in Physiology (Wang & Wang, 2026)"
+      "evidence": "early",
+      "title": "Overtrained mice kept 'reward' brain chemistry stuck high for 48 hours",
+      "why": "Two-a-day sessions with 4 hours' rest left hippocampal dopamine elevated long after - early mouse data, but treat rest days as training.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
+      "source": "Neuroscience (da Rocha et al., via FAPESP/ScienceDaily)"
     }
-  ],
-  "drill": {
-    "q": "Which claim in item 6 is the weakest?",
-    "options": [
-      "SignDrop redirects a file using a symbolic link the attacker controls.",
-      "The resulting file is created with SYSTEM-level permissions.",
-      "This can reliably be turned into full SYSTEM access on a target machine.",
-      "The bug requires Windows Defender enabled and a specific CLFS authentication mode."
-    ],
-    "answer": 2,
-    "why": "Steering the write only gets a SYSTEM-owned file onto an attacker-chosen path - nobody has shown the last step into a full SYSTEM shell, Microsoft hasn't confirmed the bug or assigned a CVE, and one independent tester called it too unreliable for real attacks."
-  }
+  ]
 }
