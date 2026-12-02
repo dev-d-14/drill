@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "id": "2026-12-01-1",
-      "tag": "AI",
-      "kind": "news",
-      "title": "A tiny gradient edit cures a small model's endless 'thinking' loop",
-      "why": "Editing a few hundred weights for minutes on one GPU pushed a 0.8B model's MATH-500 score from 15% to up to 46%.",
-      "url": "https://arxiv.org/abs/2611.33133",
-      "source": "arXiv"
-    },
-    {
-      "id": "2026-12-01-2",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A stranger's Bluetooth signal could slam a trailer's brakes at speed",
-      "why": "Four unauthenticated bytes controlled real trailer brakes with no pairing - a stark case study in skipping BLE auth.",
-      "url": "https://www.dogesec.com/blog/elecbrakes_bluetooth_brakes/",
-      "source": "dogesec (research by Element Digital)"
-    },
-    {
-      "id": "2026-12-01-3",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A 5-year-old Linux networking race condition led to a full root exploit",
-      "why": "512 racing threads, an un-partitioned slab spray, and a self-fixed KASLR bug - a clean walkthrough of a real kernel exploit chain.",
-      "url": "https://a13xp0p0v.github.io/2026/11/02/CVE-2026-31695.html",
-      "source": "a13xp0p0v.github.io (Alexander Popov)"
-    },
-    {
-      "id": "2026-12-01-4",
+      "id": "2026-12-02-1",
       "tag": "Tools",
       "kind": "news",
-      "title": "GitHub Copilot now runs fully offline on a Raspberry Pi 5",
-      "why": "An AI accelerator HAT plus a small local model gives real coding-assistant completions with zero API calls and zero cloud bill.",
-      "url": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
-      "source": "Hackaday"
+      "title": "A 1980s electric typewriter now holds conversations with Claude",
+      "why": "An Arduino hijacks the keyboard matrix so Claude's replies get typed back by the machine itself - a paper trail of your AI chats.",
+      "url": "https://www.hackster.io/news/asking-questions-and-getting-answers-on-a-claude-enabled-typewriter-8d28366b3be1",
+      "source": "Hackster News"
     },
     {
-      "id": "2026-12-01-5",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A firmware update alone gave this ESP32 alarm clock internet radio and weather",
-      "why": "Same board, same 3D-printed case - proof that a smart-home gadget can gain real features without new hardware or a cloud app.",
-      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-01-6",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Your eBPF program can keep running after you kill the process that loaded it",
-      "why": "Pin it to bpffs and the kernel keeps tracing or filtering even after Ctrl-C - useful for always-on debugging today.",
-      "url": "https://urgent.news/2026/11/28/running-ebpf-after-application-exits-the-lifecycle-of-ebpf-programs",
-      "source": "urgent.news, summarizing a dev.to post by yunwei37"
-    },
-    {
-      "id": "2026-12-01-7",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Always merge the smaller set into the bigger one - it's provably fast",
-      "why": "The 'small-to-large' trick turns an O(n^2) subtree merge into O(n log^2 n), because no element can move more than log n times.",
-      "url": "https://usaco.guide/plat/merging",
-      "source": "USACO Guide"
-    },
-    {
-      "id": "2026-12-01-8",
+      "id": "2026-12-02-2",
       "tag": "ISB",
       "kind": "news",
-      "title": "Saying 'I'm excited' before it matters beats trying to calm down",
-      "why": "In a real study, reframing nerves as excitement (not calm) raised math scores 8% and made speeches rate as more persuasive.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "APA, on Brooks (Harvard), Journal of Experimental Psychology: General"
+      "title": "Talk to yourself in third person before a high-stakes interview",
+      "why": "In a controlled speech study, coaching yourself as 'you' instead of 'I' cut shame and rumination and improved performance.",
+      "url": "https://rascl.studentorg.berkeley.edu/assets/files/self-talk_as_a_regulatory_mechanism_how_you_do_it_matters.pdf",
+      "source": "Journal of Personality and Social Psychology (Kross et al., 2014)"
     },
     {
-      "id": "2026-12-01-9",
+      "id": "2026-12-02-3",
+      "tag": "AI",
+      "kind": "news",
+      "title": "Small harness tweaks beat bigger models on coding-agent benchmarks",
+      "why": "Raising reasoning effort, enforcing a red-first TDD loop, and smarter context caching pushed one benchmark from 31 to 46 points.",
+      "url": "https://yage.ai/share/agent-harness-tricks-benchmark-en-20261109.html",
+      "source": "yage.ai"
+    },
+    {
+      "id": "2026-12-02-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A desk bell now rings for real whenever Claude needs your input",
+      "why": "Claude Code hooks fire HTTP calls to an ESP32 that swings a servo and cam to strike a mechanical bike bell - no more missed prompts.",
+      "url": "https://community.element14.com/challenges-projects/element14-presents/project-videos/w/documents/72114/building-a-claude-inspired-monitor-companion-with-an-esp32-and-mechanical-bell",
+      "source": "element14 Community"
+    },
+    {
+      "id": "2026-12-02-5",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Night owls had 70% higher odds of long-term disability in a 12-year study",
-      "why": "If you run late, don't shrug it off - treat consistent sleep as non-negotiable now rather than assuming chronotype doesn't matter.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
-      "source": "Occupational & Environmental Medicine (BMJ), Northern Finland Birth Cohort"
+      "title": "Dopamine neurons work the night shift to lock in new motor skills",
+      "why": "In mice, silencing dopamine cells only during post-training sleep erased next-day gains - protect that first hour of sleep after practice.",
+      "url": "https://www.technologynetworks.com/neuroscience/news/dopamine-keeps-training-your-brain-after-you-fall-asleep-407825",
+      "source": "Science Advances"
     },
     {
-      "id": "2026-12-01-10",
+      "id": "2026-12-02-6",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A quirk in AMD's CPU stack engine can break 'confidential' VMs",
+      "why": "Nudging the stack pointer through an undocumented control bit let researchers recover an RSA key from a single faulty signature.",
+      "url": "https://thehackernews.com/2026/01/new-stackwarp-hardware-flaw-breaks-amd.html",
+      "source": "CISPA Helmholtz Center / The Hacker News"
+    },
+    {
+      "id": "2026-12-02-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Skip the link-cut tree: a segment-tree-over-time trick does the job",
+      "why": "Compressing unchanging edges into a small auxiliary forest per time slice answers dynamic-forest path queries without coding an LCT.",
+      "url": "https://mirror.codeforces.com/topic/151625/en1",
+      "source": "Codeforces"
+    },
+    {
+      "id": "2026-12-02-8",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Your shell history tool just got a built-in AI and a mini-tmux",
+      "why": "Atuin's new daemon gives fzf-speed search, a lightweight popup overlay, and an opt-in English-to-bash helper, right in your terminal.",
+      "url": "https://blog.atuin.sh/atuin-v18-13",
+      "source": "Atuin"
+    },
+    {
+      "id": "2026-12-02-9",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "Across 51 studies, exercise plus a real diet beat supplements on aging biomarkers",
-      "why": "Train consistently and eat a real diet, not pills - that combo tracked with lower biological-age markers; OTC supplements showed no effect.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261112230452.htm",
-      "source": "Nature Medicine (Yale, Higgins-Chen lab)"
+      "evidence": "early",
+      "title": "Six months of cycling nudged a biological-age clock backward",
+      "why": "VO2 max rose 20% and epigenetic age fell - but the effect was tangled with immune-cell counts, so treat it as early, not proven.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41547677/",
+      "source": "GeroScience"
+    },
+    {
+      "id": "2026-12-02-10",
+      "tag": "India",
+      "kind": "news",
+      "title": "An Indian messaging platform's playbook for surviving traffic spikes",
+      "why": "Queue-depth-based autoscaling, idempotency keys, and CQRS read/write splits - unglamorous patterns worth stealing for your own backend.",
+      "url": "https://m.aisensy.com/blog/engineering/how-aisensy-handles-200m-api-requests-everyday/",
+      "source": "AiSensy Engineering Blog"
     }
   ]
 }
