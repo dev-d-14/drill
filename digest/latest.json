@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "items": [
     {
-      "id": "2026-12-02-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A 1980s electric typewriter now holds conversations with Claude",
-      "why": "An Arduino hijacks the keyboard matrix so Claude's replies get typed back by the machine itself - a paper trail of your AI chats.",
-      "url": "https://www.hackster.io/news/asking-questions-and-getting-answers-on-a-claude-enabled-typewriter-8d28366b3be1",
-      "source": "Hackster News"
-    },
-    {
-      "id": "2026-12-02-2",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "Talk to yourself in third person before a high-stakes interview",
-      "why": "In a controlled speech study, coaching yourself as 'you' instead of 'I' cut shame and rumination and improved performance.",
-      "url": "https://rascl.studentorg.berkeley.edu/assets/files/self-talk_as_a_regulatory_mechanism_how_you_do_it_matters.pdf",
-      "source": "Journal of Personality and Social Psychology (Kross et al., 2014)"
-    },
-    {
-      "id": "2026-12-02-3",
+      "id": "2026-12-04-1",
       "tag": "AI",
       "kind": "news",
-      "title": "Small harness tweaks beat bigger models on coding-agent benchmarks",
-      "why": "Raising reasoning effort, enforcing a red-first TDD loop, and smarter context caching pushed one benchmark from 31 to 46 points.",
-      "url": "https://yage.ai/share/agent-harness-tricks-benchmark-en-20261109.html",
-      "source": "yage.ai"
+      "title": "An agent harness lets Claude write and verify its own execution rules",
+      "why": "Each self-written policy is SMT-checked before it runs, cutting failures and lifting task success - worth stealing for your own agents.",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "InfraAI & LDOS Blog, UT Austin"
     },
     {
-      "id": "2026-12-02-4",
+      "id": "2026-12-04-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A desk bell now rings for real whenever Claude needs your input",
-      "why": "Claude Code hooks fire HTTP calls to an ESP32 that swings a servo and cam to strike a mechanical bike bell - no more missed prompts.",
-      "url": "https://community.element14.com/challenges-projects/element14-presents/project-videos/w/documents/72114/building-a-claude-inspired-monitor-companion-with-an-esp32-and-mechanical-bell",
+      "title": "A sandboxed AI coding tool leaked API keys through a quiet kit swap",
+      "why": "It tied key access to a kit's service name, not its version, so a silent update could redirect your real key to an attacker.",
+      "url": "https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes",
+      "source": "Endor Labs"
+    },
+    {
+      "id": "2026-12-04-3",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "Say 'I'm excited,' not 'calm down,' right before a high-stakes interview",
+      "why": "In real experiments, reframing nerves as excitement beat trying to relax - speeches, math scores and even karaoke improved.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
+      "source": "American Psychological Association (Brooks, 2014)"
+    },
+    {
+      "id": "2026-12-04-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A maker is building a fully open-source 4G phone around an ESP32-S3",
+      "why": "Candybar keypad, LTE modem, custom PCB, all open - a solid reference if you want hands-on hardware beyond another web app.",
+      "url": "https://community.element14.com/challenges-projects/element14-presents/b/projects/posts/sick-of-smartphones-build-your-own-esp32-open-source-phone",
       "source": "element14 Community"
     },
     {
-      "id": "2026-12-02-5",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "Dopamine neurons work the night shift to lock in new motor skills",
-      "why": "In mice, silencing dopamine cells only during post-training sleep erased next-day gains - protect that first hour of sleep after practice.",
-      "url": "https://www.technologynetworks.com/neuroscience/news/dopamine-keeps-training-your-brain-after-you-fall-asleep-407825",
-      "source": "Science Advances"
-    },
-    {
-      "id": "2026-12-02-6",
+      "id": "2026-12-04-5",
       "tag": "Research",
       "kind": "news",
-      "title": "A quirk in AMD's CPU stack engine can break 'confidential' VMs",
-      "why": "Nudging the stack pointer through an undocumented control bit let researchers recover an RSA key from a single faulty signature.",
-      "url": "https://thehackernews.com/2026/01/new-stackwarp-hardware-flaw-breaks-amd.html",
-      "source": "CISPA Helmholtz Center / The Hacker News"
+      "title": "Turn a 'minimize this ratio' problem into a string of yes or no checks",
+      "why": "Binary-search the ratio and test for a negative cycle at each guess - a clean reduction behind ratio and mean-cycle problems.",
+      "url": "https://min-ratio-cycle.readthedocs.io/en/latest/algorithm.html",
+      "source": "min-ratio-cycle (open-source docs)"
     },
     {
-      "id": "2026-12-02-7",
-      "tag": "Research",
+      "id": "2026-12-04-6",
+      "tag": "India",
       "kind": "news",
-      "title": "Skip the link-cut tree: a segment-tree-over-time trick does the job",
-      "why": "Compressing unchanging edges into a small auxiliary forest per time slice answers dynamic-forest path queries without coding an LCT.",
-      "url": "https://mirror.codeforces.com/topic/151625/en1",
-      "source": "Codeforces"
+      "title": "Zerodha built a sharded, distributed blob store out of plain SQLite",
+      "why": "Instead of reaching for S3 or a new database, they got scalable file storage by sharding many SQLite files - boring tools, used well.",
+      "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
+      "source": "Zerodha Tech"
     },
     {
-      "id": "2026-12-02-8",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Your shell history tool just got a built-in AI and a mini-tmux",
-      "why": "Atuin's new daemon gives fzf-speed search, a lightweight popup overlay, and an opt-in English-to-bash helper, right in your terminal.",
-      "url": "https://blog.atuin.sh/atuin-v18-13",
-      "source": "Atuin"
-    },
-    {
-      "id": "2026-12-02-9",
+      "id": "2026-12-04-7",
       "tag": "Science",
       "kind": "science",
       "evidence": "early",
-      "title": "Six months of cycling nudged a biological-age clock backward",
-      "why": "VO2 max rose 20% and epigenetic age fell - but the effect was tangled with immune-cell counts, so treat it as early, not proven.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41547677/",
-      "source": "GeroScience"
+      "title": "Two separate brain circuits decide if a habit forms and how strongly",
+      "why": "In mice, one circuit gates whether a habit sticks and another sets how hard it runs - early work, but a useful split to think with.",
+      "url": "https://www.eurekalert.org/news-releases/1137090",
+      "source": "Nature Communications / Kyoto University"
     },
     {
-      "id": "2026-12-02-10",
-      "tag": "India",
+      "id": "2026-12-04-8",
+      "tag": "Research",
       "kind": "news",
-      "title": "An Indian messaging platform's playbook for surviving traffic spikes",
-      "why": "Queue-depth-based autoscaling, idempotency keys, and CQRS read/write splits - unglamorous patterns worth stealing for your own backend.",
-      "url": "https://m.aisensy.com/blog/engineering/how-aisensy-handles-200m-api-requests-everyday/",
-      "source": "AiSensy Engineering Blog"
+      "title": "An ESP32 and a Raspberry Pi can sense your breathing through a wall",
+      "why": "No camera or radar needed - ambient WiFi signal wobbles reveal motion and breathing, and the whole project is open source.",
+      "url": "https://hackaday.com/2026/08/15/scanning-for-lifesigns-with-esp32-and-raspberry-pi-now-open-source/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-12-04-9",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "For student athletes, a heavy study day hurt sleep like a hard practice did",
+      "why": "A small study found schoolwork load cut sleep much like training load did - treat exam crunch like a taper week, not an afterthought.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965797",
+      "source": "International Journal of Exercise Science"
+    },
+    {
+      "id": "2026-12-04-10",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "One bpftrace line shows exactly what a live process is doing, free",
+      "why": "No restart and none of strace's slowdown - attach a histogram or filter to a running process and watch its syscalls live.",
+      "url": "https://rodhat.com/tips/2026-08-16-bpftrace-one-liners/",
+      "source": "RodHat (Console Tips)"
     }
   ]
 }
