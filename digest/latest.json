@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
-      "id": "2026-12-04-1",
+      "id": "2026-12-05-1",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A Raspberry Pi runs a local LLM that phones reach over a Bluetooth mesh",
+      "why": "No internet or router: questions relay phone-to-phone over Bluetooth to a Pi running llama.cpp, with answers streamed back the same way.",
+      "url": "https://dev.to/midopooler/i-built-an-offline-ai-assistant-for-cabin-crew-on-a-ditto-mesh-raspberry-pi-iphone-android-25dl",
+      "source": "Pulkit Midha (dev.to)"
+    },
+    {
+      "id": "2026-12-05-2",
       "tag": "AI",
       "kind": "news",
-      "title": "An agent harness lets Claude write and verify its own execution rules",
-      "why": "Each self-written policy is SMT-checked before it runs, cutting failures and lifting task success - worth stealing for your own agents.",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "source": "InfraAI & LDOS Blog, UT Austin"
+      "title": "Fine-tuning by deleting weights beats adding adapters, NYU finds",
+      "why": "A learned mask zeros under 0.05% of weights to match full fine-tuning, shrinking checkpoints ~3600x — worth trying on your own model.",
+      "url": "https://arxiv.org/abs/2611.10866",
+      "source": "arXiv (NYU / University of Calgary)"
     },
     {
-      "id": "2026-12-04-2",
-      "tag": "Tools",
+      "id": "2026-12-05-3",
+      "tag": "Research",
       "kind": "news",
-      "title": "A sandboxed AI coding tool leaked API keys through a quiet kit swap",
-      "why": "It tied key access to a kit's service name, not its version, so a silent update could redirect your real key to an attacker.",
-      "url": "https://www.endorlabs.com/blog/cve-2026-136998-docker-sandboxes",
-      "source": "Endor Labs"
+      "title": "A cockpit failover in 2008 shows why redundancy isn't safety",
+      "why": "Switching one display's data source left another feed untouched — a sharp lesson in tracing every consumer before you call a failover done.",
+      "url": "https://dev.to/katlego-ilands/qantas-72-the-failover-that-switched-the-display-and-left-the-sensor-live-2ed6",
+      "source": "Katlego (dev.to)"
     },
     {
-      "id": "2026-12-04-3",
+      "id": "2026-12-05-4",
       "tag": "ISB",
       "kind": "news",
-      "title": "Say 'I'm excited,' not 'calm down,' right before a high-stakes interview",
-      "why": "In real experiments, reframing nerves as excitement beat trying to relax - speeches, math scores and even karaoke improved.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "American Psychological Association (Brooks, 2014)"
+      "title": "Panels judge you in under a minute — mostly on how you come across",
+      "why": "A big meta-analysis found tone and presence shape first impressions more than content — open strong, since panels lock in fast.",
+      "url": "https://www.eurekalert.org/news-releases/1140697",
+      "source": "EurekAlert / University of Florida (Personnel Psychology)"
     },
     {
-      "id": "2026-12-04-4",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A maker is building a fully open-source 4G phone around an ESP32-S3",
-      "why": "Candybar keypad, LTE modem, custom PCB, all open - a solid reference if you want hands-on hardware beyond another web app.",
-      "url": "https://community.element14.com/challenges-projects/element14-presents/b/projects/posts/sick-of-smartphones-build-your-own-esp32-open-source-phone",
-      "source": "element14 Community"
-    },
-    {
-      "id": "2026-12-04-5",
+      "id": "2026-12-05-5",
       "tag": "Research",
       "kind": "news",
-      "title": "Turn a 'minimize this ratio' problem into a string of yes or no checks",
-      "why": "Binary-search the ratio and test for a negative cycle at each guess - a clean reduction behind ratio and mean-cycle problems.",
-      "url": "https://min-ratio-cycle.readthedocs.io/en/latest/algorithm.html",
-      "source": "min-ratio-cycle (open-source docs)"
+      "title": "Turn an offline update problem into divide-and-conquer with CDQ",
+      "why": "Split the timeline, solve each half, then push the left half into the right with a Fenwick tree — a staple CP trick.",
+      "url": "https://robert1003.github.io/2020/01/31/cdq-divide-and-conquer.html",
+      "source": "A Simple Blog"
     },
     {
-      "id": "2026-12-04-6",
+      "id": "2026-12-05-6",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A houseplant got its own on-device AI agent and a voice",
+      "why": "Soil-moisture sensing, a webcam and voice interaction all run on one small board — a fun template for any sensor-plus-agent project.",
+      "url": "https://projecthub.arduino.cc/samy_alxndr/clawrophyll-a-houseplant-that-runs-its-own-ai-agent-on-an-arduino-uno-q-f514bc",
+      "source": "Arduino Project Hub"
+    },
+    {
+      "id": "2026-12-05-7",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Your crashed program's debug session may already be saved",
+      "why": "systemd auto-captures core dumps — coredumpctl list and debug drop you straight into gdb on a crash you didn't know was recorded.",
+      "url": "https://dev.to/lyraalishaikh/stop-losing-crash-evidence-practical-systemd-coredump-and-coredumpctl-on-linux-4dnn",
+      "source": "Lyra (dev.to)"
+    },
+    {
+      "id": "2026-12-05-8",
       "tag": "India",
       "kind": "news",
-      "title": "Zerodha built a sharded, distributed blob store out of plain SQLite",
-      "why": "Instead of reaching for S3 or a new database, they got scalable file storage by sharding many SQLite files - boring tools, used well.",
-      "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage/",
-      "source": "Zerodha Tech"
+      "title": "NPCI is open-sourcing the engine behind India's UPI scale",
+      "why": "A re-engineered Hyperledger Fabric handles 250K+ API calls a second, plus open benchmarks for LLM safety in Indian banking.",
+      "url": "https://github.com/npci",
+      "source": "NPCI (GitHub)"
     },
     {
-      "id": "2026-12-04-7",
+      "id": "2026-12-05-9",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "Two separate brain circuits decide if a habit forms and how strongly",
-      "why": "In mice, one circuit gates whether a habit sticks and another sets how hard it runs - early work, but a useful split to think with.",
-      "url": "https://www.eurekalert.org/news-releases/1137090",
-      "source": "Nature Communications / Kyoto University"
+      "evidence": "moderate",
+      "title": "Testing yourself before a stressful day protects your reasoning",
+      "why": "In a 136-person EEG study, retrieval practice blunted how much acute stress disrupted linking facts together — worth doing before exams.",
+      "url": "https://elifesciences.org/reviewed-preprints/110350",
+      "source": "eLife (Guo et al.)"
     },
     {
-      "id": "2026-12-04-8",
-      "tag": "Research",
-      "kind": "news",
-      "title": "An ESP32 and a Raspberry Pi can sense your breathing through a wall",
-      "why": "No camera or radar needed - ambient WiFi signal wobbles reveal motion and breathing, and the whole project is open source.",
-      "url": "https://hackaday.com/2026/08/15/scanning-for-lifesigns-with-esp32-and-raspberry-pi-now-open-source/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-04-9",
+      "id": "2026-12-05-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "For student athletes, a heavy study day hurt sleep like a hard practice did",
-      "why": "A small study found schoolwork load cut sleep much like training load did - treat exam crunch like a taper week, not an afterthought.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12965797",
-      "source": "International Journal of Exercise Science"
-    },
-    {
-      "id": "2026-12-04-10",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "One bpftrace line shows exactly what a live process is doing, free",
-      "why": "No restart and none of strace's slowdown - attach a histogram or filter to a running process and watch its syscalls live.",
-      "url": "https://rodhat.com/tips/2026-08-16-bpftrace-one-liners/",
-      "source": "RodHat (Console Tips)"
+      "evidence": "moderate",
+      "title": "A single creatine dose blunted the cognitive hit of an all-nighter",
+      "why": "In a 29-person crossover RCT, a pre-dose before 21 hours awake improved logic and reaction-time tasks by up to 12% versus placebo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
+      "source": "Nutrients / Forschungszentrum Jülich"
     }
   ]
 }
