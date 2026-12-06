@@ -1,97 +1,107 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "id": "2026-12-05-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A Raspberry Pi runs a local LLM that phones reach over a Bluetooth mesh",
-      "why": "No internet or router: questions relay phone-to-phone over Bluetooth to a Pi running llama.cpp, with answers streamed back the same way.",
-      "url": "https://dev.to/midopooler/i-built-an-offline-ai-assistant-for-cabin-crew-on-a-ditto-mesh-raspberry-pi-iphone-android-25dl",
-      "source": "Pulkit Midha (dev.to)"
-    },
-    {
-      "id": "2026-12-05-2",
+      "id": "2026-12-06-1",
       "tag": "AI",
       "kind": "news",
-      "title": "Fine-tuning by deleting weights beats adding adapters, NYU finds",
-      "why": "A learned mask zeros under 0.05% of weights to match full fine-tuning, shrinking checkpoints ~3600x — worth trying on your own model.",
-      "url": "https://arxiv.org/abs/2611.10866",
-      "source": "arXiv (NYU / University of Calgary)"
+      "title": "An AI agent now writes its own prompt-cache compression recipes",
+      "why": "It searches compression combos per model and reports ~290x smaller KV caches — worth trying on your own LLM serving stack.",
+      "url": "https://arxiv.org/abs/2612.03651",
+      "source": "arXiv (AutoCache)"
     },
     {
-      "id": "2026-12-05-3",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A cockpit failover in 2008 shows why redundancy isn't safety",
-      "why": "Switching one display's data source left another feed untouched — a sharp lesson in tracing every consumer before you call a failover done.",
-      "url": "https://dev.to/katlego-ilands/qantas-72-the-failover-that-switched-the-display-and-left-the-sensor-live-2ed6",
-      "source": "Katlego (dev.to)"
-    },
-    {
-      "id": "2026-12-05-4",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "Panels judge you in under a minute — mostly on how you come across",
-      "why": "A big meta-analysis found tone and presence shape first impressions more than content — open strong, since panels lock in fast.",
-      "url": "https://www.eurekalert.org/news-releases/1140697",
-      "source": "EurekAlert / University of Florida (Personnel Psychology)"
-    },
-    {
-      "id": "2026-12-05-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Turn an offline update problem into divide-and-conquer with CDQ",
-      "why": "Split the timeline, solve each half, then push the left half into the right with a Fenwick tree — a staple CP trick.",
-      "url": "https://robert1003.github.io/2020/01/31/cdq-divide-and-conquer.html",
-      "source": "A Simple Blog"
-    },
-    {
-      "id": "2026-12-05-6",
+      "id": "2026-12-06-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A houseplant got its own on-device AI agent and a voice",
-      "why": "Soil-moisture sensing, a webcam and voice interaction all run on one small board — a fun template for any sensor-plus-agent project.",
-      "url": "https://projecthub.arduino.cc/samy_alxndr/clawrophyll-a-houseplant-that-runs-its-own-ai-agent-on-an-arduino-uno-q-f514bc",
-      "source": "Arduino Project Hub"
+      "title": "Someone wired Claude up to play Game Boy Advance and PS2 games",
+      "why": "MCP servers let an agent read emulator memory and mash buttons — a fun template for giving any agent literal hands.",
+      "url": "https://cdn.jsdelivr.net/npm/mcp-mgba@0.3.3/docs/BLOG-POST-DRAFT.md",
+      "source": "mcp-mgba project blog"
     },
     {
-      "id": "2026-12-05-7",
+      "id": "2026-12-06-3",
       "tag": "Tools",
       "kind": "news",
-      "title": "Your crashed program's debug session may already be saved",
-      "why": "systemd auto-captures core dumps — coredumpctl list and debug drop you straight into gdb on a crash you didn't know was recorded.",
-      "url": "https://dev.to/lyraalishaikh/stop-losing-crash-evidence-practical-systemd-coredump-and-coredumpctl-on-linux-4dnn",
+      "title": "A Claude Code hook makes your smart lights glow with its mood",
+      "why": "Hue bulbs pulse while Claude thinks and flash red on a permission prompt — steal the hook pattern for your own status light.",
+      "url": "https://github.com/Roach/airglow",
+      "source": "Roach/airglow (GitHub)"
+    },
+    {
+      "id": "2026-12-06-4",
+      "tag": "India",
+      "kind": "news",
+      "title": "JioHotstar cut its stats chatbot's reply time from 20s to 4s",
+      "why": "Classifying the question before picking a schema was step one of three — steal the pattern for any text-to-SQL or RAG tool.",
+      "url": "https://blog.hotstar.com/20s-to-4s-how-query-categorization-fixed-text2sql-at-scale-3c0e7d4ed452",
+      "source": "JioHotstar Engineering (Medium)"
+    },
+    {
+      "id": "2026-12-06-5",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "One bpftrace one-liner shows exactly who's opening which file",
+      "why": "No redeploy needed — trace openat live for ten seconds to catch a missing config or a process re-reading a file nonstop.",
+      "url": "https://dev.to/lyraalishaikh/stop-guessing-production-latency-practical-bpftrace-one-liners-for-linux-debugging-2g71",
       "source": "Lyra (dev.to)"
     },
     {
-      "id": "2026-12-05-8",
-      "tag": "India",
+      "id": "2026-12-06-6",
+      "tag": "Research",
       "kind": "news",
-      "title": "NPCI is open-sourcing the engine behind India's UPI scale",
-      "why": "A re-engineered Hyperledger Fabric handles 250K+ API calls a second, plus open benchmarks for LLM safety in Indian banking.",
-      "url": "https://github.com/npci",
-      "source": "NPCI (GitHub)"
+      "title": "A redesigned LZ4 trades some ratio for branch-free decode speed",
+      "why": "Splitting tokens from literals lets the CPU parse ahead; benchmarks are mixed, but the format-design trick is the real lesson.",
+      "url": "https://hn.svelte.dev/item/48922838",
+      "source": "Hacker News (Show HN: misa77)"
     },
     {
-      "id": "2026-12-05-9",
+      "id": "2026-12-06-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "The Li Chao tree: a cleaner convex-hull trick for online DP",
+      "why": "It answers 'best line at x' in log time as lines arrive in any order — a staple for Codeforces DP-optimization problems.",
+      "url": "https://cp-algorithms.com/geometry/convex_hull_trick.html",
+      "source": "cp-algorithms.com"
+    },
+    {
+      "id": "2026-12-06-8",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "A 5-minute daily breathing drill beat meditation at lifting mood",
+      "why": "Stanford's 'cyclic sighing' builds calm over weeks, not instantly — start it now so you're steadier by interview day.",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "source": "Stanford Medicine"
+    },
+    {
+      "id": "2026-12-06-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Testing yourself before a stressful day protects your reasoning",
-      "why": "In a 136-person EEG study, retrieval practice blunted how much acute stress disrupted linking facts together — worth doing before exams.",
-      "url": "https://elifesciences.org/reviewed-preprints/110350",
-      "source": "eLife (Guo et al.)"
+      "title": "Pulling an all-nighter reliably slows your reactions, review finds",
+      "why": "Across athlete studies, total sleep loss consistently hurt reaction time and accuracy; partial-restriction effects were murkier.",
+      "url": "https://apcz.umk.pl/QS/article/view/75983",
+      "source": "Quality in Sport (review)"
     },
     {
-      "id": "2026-12-05-10",
+      "id": "2026-12-06-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "A single creatine dose blunted the cognitive hit of an all-nighter",
-      "why": "In a 29-person crossover RCT, a pre-dose before 21 hours awake improved logic and reaction-time tasks by up to 12% versus placebo.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
-      "source": "Nutrients / Forschungszentrum Jülich"
+      "evidence": "early",
+      "title": "Nutrient-rich diets linked to better lifting performance when young",
+      "why": "Early, observational data (n=78) in non-athletes ties diet quality to reps-to-failure and recovery markers — not proof yet.",
+      "url": "https://www.nature.com/articles/s41598-026-37363-8",
+      "source": "Scientific Reports"
     }
-  ]
+  ],
+  "drill": {
+    "q": "Which claim in item 4 is the weakest?",
+    "options": [
+      "\"cut its stats chatbot's reply time from 20s to 4s\" -- the measured end-to-end result",
+      "\"Classifying the question before picking a schema\" -- credited as the single cause of the full 20s-to-4s drop",
+      "the pattern is reusable for other text-to-SQL or RAG tools"
+    ],
+    "answer": 1,
+    "why": "Categorization alone only cut p90 latency from 20s to about 10s; the rest came from prompt/output compression and a separate denormalized schema for live-match queries -- three techniques, not one."
+  }
 }
