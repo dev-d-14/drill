@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "items": [
     {
-      "id": "2026-12-08-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Claude flew a $100 drone indoors off a camera feed and a safety guard",
-      "why": "A local harness handled timing and a hard safety cap while Claude only chose moves — a clean split worth copying for any slow-model robot.",
-      "url": "https://groundtruth.day/news/claude-tello-drone-agent-control-demo-2026-12-06.html",
-      "source": "Ground Truth"
-    },
-    {
-      "id": "2026-12-08-2",
-      "tag": "AI",
-      "kind": "news",
-      "title": "One add-on layer lets transformers train and run on compressed token sequences",
-      "why": "No new inference kernels needed; compressing tokens speeds up prefill near-quadratically at long context — worth testing on your own runs.",
-      "url": "https://arxiv.org/abs/2612.02368",
-      "source": "arXiv"
-    },
-    {
-      "id": "2026-12-08-3",
+      "id": "2026-12-10-1",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "20 minutes of cycling protected sleep-deprived memory almost like a nap did",
-      "why": "After 30 hours awake, both exercise and a 90-minute nap cut memory loss by about 22% versus nothing — useful before an all-nighter.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-      "source": "ScienceDaily (McGill University)"
+      "title": "A single phone alert can blank your focus for about seven seconds",
+      "why": "A Lausanne lab study found alert relevance and checking habits predict the hit better than total screen time — mute previews on noisy apps.",
+      "url": "https://gcn.com/smartphone-notification-disrupts-focus-seven-seconds/22854",
+      "source": "GCN (University of Lausanne study)"
     },
     {
-      "id": "2026-12-08-4",
+      "id": "2026-12-10-2",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A 147,000-person study found the exact lift-plus-cardio sweet spot for longevity",
+      "why": "90-119 min/week of strength training alongside solid cardio cut death risk the most — a concrete weekly target beyond 'just exercise more'.",
+      "url": "https://scitechdaily.com/the-best-exercise-combination-for-longevity-according-to-a-30-year-study/",
+      "source": "SciTechDaily (British Journal of Sports Medicine)"
+    },
+    {
+      "id": "2026-12-10-3",
+      "tag": "AI",
+      "kind": "news",
+      "title": "NVIDIA turns solved LLM reasoning into cheap, reusable CPU code",
+      "why": "Agentic Reasoning Caching compiles past reasoning into code modules matching frontier accuracy at up to 291x lower cost per call.",
+      "url": "https://arxiv.org/abs/2611.09891",
+      "source": "arXiv (NVIDIA)"
+    },
+    {
+      "id": "2026-12-10-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "A CDN's slowdown traced back to Linux quietly throttling TCP, not the network",
-      "why": "A memory-hungry cgroup can throttle all its sockets for a second at a time; check memory.events for sock_throttled before blaming the wire.",
-      "url": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+      "title": "A hobbyist wrote a real Unix-like OS for a $3 ESP32 chip, in Rust",
+      "why": "EspressoOS runs preemptive multitasking, ELF binaries and SSH on one chip — a deep weekend rabbit hole if you like bare-metal Rust.",
+      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
       "source": "Hackaday"
     },
     {
-      "id": "2026-12-08-5",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A $20 ESP32 touchscreen alarm now streams radio and shows live weather",
-      "why": "Fully offline, no subscription, configured from a browser — an easy weekend clone if you want a smarter alarm clock.",
-      "url": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-08-6",
+      "id": "2026-12-10-5",
       "tag": "Research",
       "kind": "news",
-      "title": "A persistent segment tree answers ‘k-th smallest in this range’ in log n",
-      "why": "Subtracting counts between two versioned roots gives any subrange instantly — mind the ‘amortization trap’ when reusing old versions.",
-      "url": "https://aicassindra.com/blogs/algorithms/algo_persistent_data.html",
-      "source": "Belgavi.AI Lab"
+      "title": "A dev had a team of Claude agents design a robot with no CAD experience",
+      "why": "Splitting CAD, electronics, firmware and physics-sim across agents beat one generalist agent — steal the pattern for your own builds.",
+      "url": "https://wccftech.com/claude-code-designs-12-actuator-quadruped-robot-99-parts-firmware-simulation/",
+      "source": "WCCFTech"
     },
     {
-      "id": "2026-12-08-7",
+      "id": "2026-12-10-6",
       "tag": "Tools",
       "kind": "news",
-      "title": "A TeamCity bug let attackers hijack build agents by guessing a number",
-      "why": "Agents are numbered from 1 upward, so impersonating one took about two HTTP requests — patch now if you self-host TeamCity.",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "title": "A new profiler shows exactly which line of your eBPF code burns cycles",
+      "why": "If a kernel path feels slow, check TLB miss rate alongside cycle count before blaming the network — brr now makes that visible.",
+      "url": "https://hn.svelte.dev/item/49085811",
+      "source": "Hacker News discussion (tanelpoder/brr)"
+    },
+    {
+      "id": "2026-12-10-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A segment-tree trick re-answers tree DP queries after any node changes",
+      "why": "Heavy-light decomposition plus function composition turns slow recomputation into log-squared updates — solid prep for hard CF rounds.",
+      "url": "https://codeforces.com/blog/entry/159253",
+      "source": "Codeforces (gelastropod)"
+    },
+    {
+      "id": "2026-12-10-8",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "Telling yourself 'I'm excited,' not 'calm down,' sharpens performance under pressure",
+      "why": "Harvard research found reframing nerves as excitement beat trying to relax across speeches, math tests and singing — try it beforehand.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
+      "source": "APA (Harvard Business School)"
+    },
+    {
+      "id": "2026-12-10-9",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A classic ASP.NET bug let attackers run code within hours of disclosure",
+      "why": "A crafted request abusing runtime compilation gave unauthenticated RCE on IIS — patch now if you still run classic .NET Framework apps.",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
       "source": "The Hacker News"
     },
     {
-      "id": "2026-12-08-8",
-      "tag": "Research",
+      "id": "2026-12-10-10",
+      "tag": "Tools",
       "kind": "news",
-      "title": "Docker's sandboxed coding agents could quietly leak your API keys",
-      "why": "Approved domains weren't re-checked later, so a compromised plugin update could quietly redirect your keys — update and rotate them.",
-      "url": "https://www.scworld.com/brief/docker-sandboxes-vulnerability-exposes-developer-api-keys",
-      "source": "SC Media"
-    },
-    {
-      "id": "2026-12-08-9",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "A top Indian VC firm's succession mess is a case study in key-person risk",
-      "why": "Two senior exits and an unsettled successor at Fireside Ventures is exactly the governance question an interviewer might raise.",
-      "url": "https://inc42.com/features/fireside-ventures-changing-guard-exits-power-struggle-and-the-succession-question/",
-      "source": "Inc42"
-    },
-    {
-      "id": "2026-12-08-10",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "early",
-      "title": "In mice, overtraining kept brain dopamine elevated for two full days",
-      "why": "Escalating training without rest disrupted dopamine regulation far longer than one hard session did — recovery isn't optional, even here.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
-      "source": "ScienceDaily (FAPESP)"
+      "title": "One missing check in NVIDIA's GPU driver let a sandboxed pod become host root",
+      "why": "Just opening /dev/nvidia0 chained a use-after-free into full root — a reminder that 'unprivileged' containers still share the kernel.",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "source": "The Hacker News (Stealthium research)"
     }
   ]
 }
