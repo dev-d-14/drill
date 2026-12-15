@@ -57,6 +57,9 @@ final class CalendarScreen {
             }
         }
 
+        // Which days have a Codeforces or CodeChef contest (from CalExtras' cache).
+        boolean[] contest = CalExtras.contestDays(a, month);
+
         LinearLayout panel = Ui.col(a);
         panel.setBackground(Ui.fill(Ui.BLACK, 4));
         Ui.pad(panel, 8, 10, 8, 10);
@@ -101,6 +104,7 @@ final class CalendarScreen {
                 }
                 String what = Store.allDone(a, d) ? ", every habit done" : busy[n] ? ", has events" : "";
                 cell.setContentDescription(n + what);
+                if (contest[n]) CalExtras.markContest(cell, isToday);
                 cell.setOnClickListener(v -> {
                     a.calDay = d;
                     a.refresh();
@@ -109,7 +113,7 @@ final class CalendarScreen {
             }
             panel.addView(row, Ui.lp(Ui.MATCH, Ui.WRAP));
         }
-        panel.addView(Ui.text(a, "Small square: events that day. Bar: every habit done.", 12, Ui.MUTED, Ui.regular),
+        panel.addView(Ui.text(a, "Small square: events that day. Bar: every habit done. Dot: a CF / CC contest.", 12, Ui.MUTED, Ui.regular),
                 Ui.gap(Ui.lp(Ui.WRAP, Ui.WRAP), 2, 8, 0, 0));
         body.addView(panel, Ui.lp(Ui.MATCH, Ui.WRAP));
 
@@ -119,7 +123,12 @@ final class CalendarScreen {
         body.addView(Ui.label(a, d.equals(today) ? dayName + " · today" : dayName, Ui.CREAM),
                 Ui.gap(Ui.lp(Ui.WRAP, Ui.WRAP), 0, 14, 0, 0));
         List<Cal.Ev> events = Cal.on(a, d);
+        // On a training day the "Training day" card below already covers a calendar block named Train / Workout.
+        boolean trainDay = !d.isBefore(today) && Store.isTrainingDay(a, d);
+        String workout = TodayScreen.workoutName(a);
         for (Cal.Ev e : events) {
+            if (trainDay && TodayScreen.isTraining(e.title, workout)) continue;
+            if (CalExtras.isListedContest(a, d, e.title)) continue;   // shown in the contest panel below, with "Added"
             LinearLayout card = Ui.card(a, Ui.CREAM, v -> EventEditor.edit(a, e));
             card.setBackground(Ui.press(Ui.stroke(Ui.CREAM, 4, false), 4));
             card.setMinimumHeight(Ui.dp(52));
@@ -129,7 +138,7 @@ final class CalendarScreen {
             card.addView(texts, Ui.lp(0, Ui.WRAP, 1));
             body.addView(card, Ui.gap(Ui.lp(Ui.MATCH, Ui.WRAP), 0, 8, 0, 0));
         }
-        if (!d.isBefore(today) && Store.isTrainingDay(a, d)) {
+        if (trainDay) {
             JSONObject plan = Store.activePlan(a);
             LinearLayout card = Ui.card(a, Ui.BLACK, null);
             card.setMinimumHeight(Ui.dp(52));
@@ -138,6 +147,9 @@ final class CalendarScreen {
         } else if (events.isEmpty()) {
             body.addView(Ui.text(a, "No events.", 14, Ui.CREAM, Ui.regular), Ui.gap(Ui.lp(Ui.WRAP, Ui.WRAP), 0, 8, 0, 0));
         }
+
+        View contestsToday = CalExtras.contestsOn(a, d);
+        if (contestsToday != null) body.addView(contestsToday, Ui.gap(Ui.lp(Ui.MATCH, Ui.WRAP), 0, 8, 0, 0));
 
         body.addView(CalExtras.extras(a), Ui.gap(Ui.lp(Ui.MATCH, Ui.WRAP), 0, 14, 0, 0));
 

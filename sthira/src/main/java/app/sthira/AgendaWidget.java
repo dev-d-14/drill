@@ -77,19 +77,24 @@ public final class AgendaWidget extends AppWidgetProvider {
                 + today.getDayOfWeek().getDisplayName(TextStyle.SHORT, Locale.ENGLISH).toUpperCase(Locale.ROOT);
 
         List<StampRenderer.Line> lines = new ArrayList<>();
+        String trained = Store.trained(c, today);
+        boolean trainDue = Store.isTrainingDay(c, today) || Store.sessionDone(c);
+        String workout = TodayScreen.workoutName(c);
+        // Same rule as the Today tab: a calendar block that just says "Train" or "Workout" folds into the Train line.
+        int trainAt = -1;
         for (Cal.Ev e : Cal.on(c, today)) {
+            if (trainDue && TodayScreen.isTraining(e.title, workout)) {
+                if (trainAt < 0 && !e.allDay && e.first.equals(today)) trainAt = e.startMinute();
+                continue;
+            }
             lines.add(new StampRenderer.Line((e.allDay ? "All day" : Store.hhmm(e.startMinute())) + "  " + e.title,
                     StampRenderer.EVENT, e.startMinute()));
         }
         JSONObject log = Store.dayOrEmpty(c, today);
         boolean hideDigest = Store.root(c).optBoolean("hideDigest", false);
-        String trained = Store.trained(c, today);
-        boolean trainDue = Store.isTrainingDay(c, today) || Store.sessionDone(c);
-        JSONObject w = Store.nextWorkout(c);
-        String workout = Store.sessionDone(c) ? Store.session(c).optString("name") : w == null ? "" : w.optString("name");
         String[] names = {"Digest", "Meditate", "Train · " + workout, "Shutdown"};
         int[] minutes = {Store.minutes(Store.digestTime(c)), Store.minutes(Store.homeTime(c)),
-                Store.minutes(Store.trainTime(c)), Store.minutes(Store.shutTime(c))};
+                trainAt >= 0 ? trainAt : Store.minutes(Store.trainTime(c)), Store.minutes(Store.shutTime(c))};
         boolean[] shown = {!hideDigest, true, trainDue, true};
         boolean[] done = {log.optBoolean("digest", false), Store.meditated(c, today), !trained.isEmpty(), Store.shutDown(c, today)};
         boolean missed = "missed".equals(trained);

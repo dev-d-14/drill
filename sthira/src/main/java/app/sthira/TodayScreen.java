@@ -1,5 +1,6 @@
 package app.sthira;
 
+import android.content.Context;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.FrameLayout;
@@ -63,9 +64,26 @@ final class TodayScreen {
             connect.addView(texts, Ui.lp(0, Ui.WRAP, 1));
             items.add(new Item(-2, connect));
         }
-        for (Cal.Ev e : Cal.on(a, d)) items.add(new Item(e.startMinute(), eventCard(a, e)));
+        // A day with a workout gets one training card. A calendar block for the same workout ("Train", "Training day",
+        // "Workout", the workout's name) would only repeat it: today the habit card stays, since it opens Train and
+        // logs, and takes the block's time; on later days the block stays, since it has the time.
+        String workout = workoutName(a);
+        boolean trains = isToday ? Store.isTrainingDay(a, d) || Store.sessionDone(a)
+                : !d.isBefore(today) && Store.isTrainingDay(a, d);
+        boolean calTrain = false;
+        Cal.Ev trainEv = null;
+        for (Cal.Ev e : Cal.on(a, d)) {
+            if (trains && isTraining(e.title, workout)) {
+                calTrain = true;
+                if (isToday) {
+                    if (trainEv == null && !e.allDay && e.first.equals(d)) trainEv = e;
+                    continue;
+                }
+            }
+            items.add(new Item(e.startMinute(), eventCard(a, e)));
+        }
 
-        if (isToday) addHabits(a, items);
+        if (isToday) addHabits(a, items, trainEv);
         // Everything lives in one file on the phone; after a few days of use, ask once a day until a backup exists.
         if (isToday && Backup.target(a) == null) {
             long used = 0;
@@ -78,8 +96,8 @@ final class TodayScreen {
                         PENDING, "SET UP", v -> Backup.choose(a))));
             }
         }
-        else if (d.isBefore(today)) items.add(new Item(1500, pastSummary(a, d)));
-        else if (Store.isTrainingDay(a, d)) {
+        if (d.isBefore(today)) items.add(new Item(1500, pastSummary(a, d)));
+        else if (!isToday && trains && !calTrain) {
             LinearLayout planned = Ui.card(a, Ui.BLACK, null);
             planned.addView(Ui.titled(a, "TRAINING DAY", "Planned in " + Store.activePlan(a).optString("name"),
                     Ui.CREAM, Ui.MUTED), Ui.lp(0, Ui.WRAP, 1));
@@ -139,7 +157,31 @@ final class TodayScreen {
         return card;
     }
 
-    private static void addHabits(MainActivity a, List<Item> items) {
+    /** The workout today's training card is about: the one logged today, else the next in the rotation. */
+    static String workoutName(Context c) {
+        if (Store.sessionDone(c)) return Store.session(c).optString("name");
+        JSONObject w = Store.nextWorkout(c);
+        return w == null ? "" : w.optString("name");
+    }
+
+    private static final String[] TRAINING_TITLES = {"train", "training", "train day", "training day", "training session",
+            "workout", "workouts", "work out", "workout day", "workout session", "gym", "gym session", "exercise"};
+
+    /** True when a calendar title just names the day's training, e.g. "Train", "Training day", "Workout · Upper A". */
+    static boolean isTraining(String title, String workout) {
+        String t = words(title), w = words(workout);
+        for (String s : TRAINING_TITLES) if (t.equals(s)) return true;
+        if (w.isEmpty()) return false;
+        if (w.length() > 2 && t.equals(w)) return true;
+        for (String s : new String[]{"train ", "training ", "workout ", "gym "}) if (t.equals(s + w)) return true;
+        return false;
+    }
+
+    private static String words(String s) {
+        return s == null ? "" : s.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", " ").trim();
+    }
+
+    private static void addHabits(MainActivity a, List<Item> items, Cal.Ev trainEv) {
         LocalDate today = LocalDate.now();
         JSONObject log = Store.dayOrEmpty(a, today);
         boolean hideDigest = Store.root(a).optBoolean("hideDigest", false);
@@ -152,7 +194,7 @@ final class TodayScreen {
 
         // The first habit not yet done, in the order of the day, is the one to highlight.
         int[] minutes = {Store.minutes(Store.digestTime(a)), Store.minutes(Store.homeTime(a)),
-                Store.minutes(Store.trainTime(a)), Store.minutes(Store.shutTime(a))};
+                trainEv != null ? trainEv.startMinute() : Store.minutes(Store.trainTime(a)), Store.minutes(Store.shutTime(a))};
         boolean[] pending = {!hideDigest && !digestDone, !medDone, trainDue && !trainDone, !shutDone};
 
         // Never miss twice: a habit missed yesterday and not done yet today goes to the front.
@@ -194,10 +236,11 @@ final class TodayScreen {
                 "START", v -> a.open(MainActivity.MEDITATE))));
         if (trainDue) {
             JSONObject w = Store.nextWorkout(a);
-            String name = Store.sessionDone(a) ? Store.session(a).optString("name") : w == null ? "" : w.optString("name");
+            String name = workoutName(a);
             int count = w == null || w.optJSONArray("ex") == null ? 0 : w.optJSONArray("ex").length();
             String sub = "done".equals(trained) ? "Logged" : "rest".equals(trained) ? "Marked as a rest day"
                     : "missed".equals(trained) ? "Marked as missed" : missedY[2] ? again : count + " exercises, about 30 minutes";
+            if (trainEv != null && !trainDone) sub = trainEv.timeText() + " · " + sub;
             items.add(new Item(minutes[2], habit(a, "TRAIN · " + name.toUpperCase(Locale.ROOT), sub,
                     "missed".equals(trained) ? MISSED : trainDone ? DONE : next == 2 ? NEXT : PENDING, "OPEN",
                     v -> a.open(MainActivity.TRAIN))));

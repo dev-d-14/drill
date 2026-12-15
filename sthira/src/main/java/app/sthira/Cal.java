@@ -19,7 +19,10 @@ import java.time.LocalTime;
 import java.time.ZoneId;
 import java.time.ZoneOffset;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
+import java.util.Set;
 
 /**
  * Reads and writes the phone's own calendar, so Google Calendar stays the store underneath
@@ -69,7 +72,10 @@ final class Cal {
         ContentUris.appendId(b, end);
         String[] cols = {Instances.EVENT_ID, Instances.TITLE, Instances.BEGIN, Instances.END,
                 Instances.ALL_DAY, Instances.RRULE};
-        try (Cursor cur = c.getContentResolver().query(b.build(), cols, Instances.VISIBLE + "=1", null,
+        // Cancelled instances (a deleted occurrence of a repeating event) stay in the table; leave them out.
+        String where = Instances.VISIBLE + "=1 AND (" + Instances.STATUS + " IS NULL OR "
+                + Instances.STATUS + "!=" + Instances.STATUS_CANCELED + ")";
+        try (Cursor cur = c.getContentResolver().query(b.build(), cols, where, null,
                 Instances.BEGIN + " ASC")) {
             while (cur != null && cur.moveToNext()) {
                 Ev e = new Ev();
@@ -80,19 +86,44 @@ final class Cal {
                 e.allDay = cur.getInt(4) != 0;
                 String rule = cur.getString(5);
                 e.repeating = rule != null && !rule.isEmpty();
-                if (e.allDay) {
-                    // All-day events are stored as UTC midnights with an exclusive end.
-                    e.first = Instant.ofEpochMilli(e.begin).atZone(ZoneOffset.UTC).toLocalDate();
-                    LocalDate endDay = Instant.ofEpochMilli(e.end).atZone(ZoneOffset.UTC).toLocalDate();
-                    e.last = endDay.isAfter(e.first) ? endDay.minusDays(1) : e.first;
-                } else {
-                    e.first = Instant.ofEpochMilli(e.begin).atZone(z).toLocalDate();
-                    e.last = Instant.ofEpochMilli(Math.max(e.begin, e.end - 1)).atZone(z).toLocalDate();
-                }
+                place(e, z);
                 if (e.last.isBefore(from) || e.first.isAfter(to)) continue;
                 out.add(e);
             }
         } catch (Exception ignored) {
+        }
+        return dedupe(out);
+    }
+
+    private static final long DAY_MS = 86_400_000L;
+
+    /** Sets the local days an event touches. */
+    static void place(Ev e, ZoneId z) {
+        // All-day events are stored as UTC midnights with an exclusive end. A few sync adapters write
+        // local midnights instead; read those in the local zone so the day doesn't slip back by one.
+        ZoneId zone = !e.allDay ? z
+                : Math.floorMod(e.begin, DAY_MS) == 0 && Math.floorMod(e.end, DAY_MS) == 0 ? ZoneOffset.UTC : z;
+        e.first = Instant.ofEpochMilli(e.begin).atZone(zone).toLocalDate();
+        if (e.allDay) {
+            LocalDate endDay = Instant.ofEpochMilli(e.end).atZone(zone).toLocalDate();
+            e.last = endDay.isAfter(e.first) ? endDay.minusDays(1) : e.first;
+        } else {
+            e.last = Instant.ofEpochMilli(Math.max(e.begin, e.end - 1)).atZone(zone).toLocalDate();
+        }
+    }
+
+    /**
+     * Drops copies of the same event: one holiday often comes from several calendars ("Holidays in
+     * India" on two accounts plus the phone's own). Same title, ignoring case and spacing, same start
+     * day and all-day flag, and for timed events the same start time. The first one is kept.
+     */
+    static List<Ev> dedupe(List<Ev> events) {
+        Set<String> seen = new HashSet<>();
+        List<Ev> out = new ArrayList<>();
+        for (Ev e : events) {
+            String title = e.title.trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT);
+            String key = title + "|" + e.first + "|" + (e.allDay ? "all" : String.valueOf(e.begin / 60_000L));
+            if (seen.add(key)) out.add(e);
         }
         return out;
     }
