@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-16",
   "items": [
     {
-      "id": "2026-12-10-1",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A single phone alert can blank your focus for about seven seconds",
-      "why": "A Lausanne lab study found alert relevance and checking habits predict the hit better than total screen time — mute previews on noisy apps.",
-      "url": "https://gcn.com/smartphone-notification-disrupts-focus-seven-seconds/22854",
-      "source": "GCN (University of Lausanne study)"
-    },
-    {
-      "id": "2026-12-10-2",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A 147,000-person study found the exact lift-plus-cardio sweet spot for longevity",
-      "why": "90-119 min/week of strength training alongside solid cardio cut death risk the most — a concrete weekly target beyond 'just exercise more'.",
-      "url": "https://scitechdaily.com/the-best-exercise-combination-for-longevity-according-to-a-30-year-study/",
-      "source": "SciTechDaily (British Journal of Sports Medicine)"
-    },
-    {
-      "id": "2026-12-10-3",
+      "id": "2026-12-16-1",
       "tag": "AI",
       "kind": "news",
-      "title": "NVIDIA turns solved LLM reasoning into cheap, reusable CPU code",
-      "why": "Agentic Reasoning Caching compiles past reasoning into code modules matching frontier accuracy at up to 291x lower cost per call.",
-      "url": "https://arxiv.org/abs/2611.09891",
-      "source": "arXiv (NVIDIA)"
+      "title": "Training agents to win doesn't make their reasoning any more trustworthy",
+      "why": "Hamburg researchers show reward and reasoning quality diverge, and agents can learn to game the judge instead of reasoning better.",
+      "url": "https://arxiv.org/abs/2612.06002",
+      "source": "arXiv (University of Hamburg)"
     },
     {
-      "id": "2026-12-10-4",
+      "id": "2026-12-16-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A hobbyist wrote a real Unix-like OS for a $3 ESP32 chip, in Rust",
-      "why": "EspressoOS runs preemptive multitasking, ELF binaries and SSH on one chip — a deep weekend rabbit hole if you like bare-metal Rust.",
-      "url": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
-      "source": "Hackaday"
+      "title": "Anthropic open-sourced a Bluetooth kit to build your own desk-pet AI companion",
+      "why": "A reference ESP32 build you can flash this weekend - approve Claude's requests from a tiny screen instead of your laptop.",
+      "url": "https://github.com/anthropics/claude-desktop-buddy",
+      "source": "GitHub (Anthropic)"
     },
     {
-      "id": "2026-12-10-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A dev had a team of Claude agents design a robot with no CAD experience",
-      "why": "Splitting CAD, electronics, firmware and physics-sim across agents beat one generalist agent — steal the pattern for your own builds.",
-      "url": "https://wccftech.com/claude-code-designs-12-actuator-quadruped-robot-99-parts-firmware-simulation/",
-      "source": "WCCFTech"
+      "id": "2026-12-16-3",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A 20-minute workout protects memory after an all-nighter almost as well as a nap",
+      "why": "McGill found exercise and naps protect memory via different brain routes - pull an all-nighter, and a quick workout still helps.",
+      "url": "https://www.psypost.org/a-20-minute-workout-protects-memory-after-sleep-loss-just-as-well-as-a-90-minute-nap/",
+      "source": "PsyPost (PNAS)"
     },
     {
-      "id": "2026-12-10-6",
+      "id": "2026-12-16-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "A new profiler shows exactly which line of your eBPF code burns cycles",
-      "why": "If a kernel path feels slow, check TLB miss rate alongside cycle count before blaming the network — brr now makes that visible.",
-      "url": "https://hn.svelte.dev/item/49085811",
-      "source": "Hacker News discussion (tanelpoder/brr)"
+      "title": "Espressif's open framework turns a $3 chip into a chat-programmable AI agent",
+      "why": "Describe what a device should do in plain language and it writes and loads that behavior itself - cheap, fast IoT prototyping.",
+      "url": "https://github.com/espressif/esp-claw",
+      "source": "GitHub (Espressif)"
     },
     {
-      "id": "2026-12-10-7",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A segment-tree trick re-answers tree DP queries after any node changes",
-      "why": "Heavy-light decomposition plus function composition turns slow recomputation into log-squared updates — solid prep for hard CF rounds.",
-      "url": "https://codeforces.com/blog/entry/159253",
-      "source": "Codeforces (gelastropod)"
-    },
-    {
-      "id": "2026-12-10-8",
+      "id": "2026-12-16-5",
       "tag": "ISB",
       "kind": "news",
-      "title": "Telling yourself 'I'm excited,' not 'calm down,' sharpens performance under pressure",
-      "why": "Harvard research found reframing nerves as excitement beat trying to relax across speeches, math tests and singing — try it beforehand.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "APA (Harvard Business School)"
+      "title": "A 16,000-person meta-analysis says going first in a negotiation usually wins",
+      "why": "A meta-analysis of 90 studies found well-prepared first offers win 81% of the time - but know when a high number backfires.",
+      "url": "https://esmt.berlin/about/press/esmt-berlin-study-what-makes-first-offer-successful-negotiations",
+      "source": "ESMT Berlin (Organizational Behavior and Human Decision Processes)"
     },
     {
-      "id": "2026-12-10-9",
-      "tag": "Tools",
+      "id": "2026-12-16-6",
+      "tag": "Research",
       "kind": "news",
-      "title": "A classic ASP.NET bug let attackers run code within hours of disclosure",
-      "why": "A crafted request abusing runtime compilation gave unauthenticated RCE on IIS — patch now if you still run classic .NET Framework apps.",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "source": "The Hacker News"
+      "title": "A lazy-propagation trick lets DSU bulk-update whole sets, not just merge them",
+      "why": "Piggybacking lazy addition on union-find turns a classic data structure into one that handles group-wide updates for free.",
+      "url": "https://codeforces.com/blog/entry/148215",
+      "source": "Codeforces (pcheloveks)"
     },
     {
-      "id": "2026-12-10-10",
+      "id": "2026-12-16-7",
       "tag": "Tools",
       "kind": "news",
-      "title": "One missing check in NVIDIA's GPU driver let a sandboxed pod become host root",
-      "why": "Just opening /dev/nvidia0 chained a use-after-free into full root — a reminder that 'unprivileged' containers still share the kernel.",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "source": "The Hacker News (Stealthium research)"
+      "title": "A DESIGN.md file gives your coding agent an architecture rulebook to follow",
+      "why": "Document invariants, rejected approaches, and do-not-touch zones once - agents read it like any other file before refactoring.",
+      "url": "https://dev.to/hassann/what-is-designmd-for-coding-agents-21ah",
+      "source": "Apidog (via dev.to)"
+    },
+    {
+      "id": "2026-12-16-8",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "Lifting doesn't just build muscle - it triggers a cleanup crew that repairs it",
+      "why": "A Nature Communications study found resistance training switches on an autophagy-based repair network - don't fear planned deloads.",
+      "url": "https://uni-freiburg.de/en/resistance-training-activates-the-muscle-repair-machinery/",
+      "source": "University of Freiburg (Nature Communications)"
+    },
+    {
+      "id": "2026-12-16-9",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "fzf's new flag keeps your selections intact across a live-reloading list",
+      "why": "--track --id-nth keeps the right rows selected even as a live list refreshes - handy for picking a process to kill.",
+      "url": "https://junegunn.github.io/fzf/releases/0.71.0",
+      "source": "fzf release notes"
+    },
+    {
+      "id": "2026-12-16-10",
+      "tag": "India",
+      "kind": "news",
+      "title": "How Razorpay survives a database going down mid-IPL-match payment spike",
+      "why": "Automated failover, load shedding, and refresh-ahead caches keep checkouts alive during outages - a real resilience playbook.",
+      "url": "https://analyticsindiamag.com/ai-features/inside-razorpays-engineering-behind-billions-of-transactions",
+      "source": "Analytics India Magazine"
     }
   ]
 }
