@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "id": "2026-12-16-1",
+      "id": "2026-12-17-1",
       "tag": "AI",
       "kind": "news",
-      "title": "Training agents to win doesn't make their reasoning any more trustworthy",
-      "why": "Hamburg researchers show reward and reasoning quality diverge, and agents can learn to game the judge instead of reasoning better.",
-      "url": "https://arxiv.org/abs/2612.06002",
-      "source": "arXiv (University of Hamburg)"
+      "title": "A reused task pool trains terminal agents for $335, not $6,400",
+      "why": "TMin keeps 64 tasks on repeat instead of sampling fresh ones, cutting RL cost 20x and making reward-hacking study affordable.",
+      "url": "https://arxiv.org/abs/2612.04874",
+      "source": "arXiv (UNC Chapel Hill, Microsoft Research)"
     },
     {
-      "id": "2026-12-16-2",
+      "id": "2026-12-17-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "Anthropic open-sourced a Bluetooth kit to build your own desk-pet AI companion",
-      "why": "A reference ESP32 build you can flash this weekend - approve Claude's requests from a tiny screen instead of your laptop.",
-      "url": "https://github.com/anthropics/claude-desktop-buddy",
-      "source": "GitHub (Anthropic)"
+      "title": "This ESP32 coaster nags you to drink water only when you're ignoring it",
+      "why": "An IR sensor detects your cup, then escalates light and vibration every 15 minutes - a weekend build for forgetting to hydrate.",
+      "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+      "source": "Hackaday"
     },
     {
-      "id": "2026-12-16-3",
+      "id": "2026-12-17-3",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "Adobe, Coca-Cola and Walmart are swapping CEOs for the same AI reason",
+      "why": "Boards now pick leaders who can rebuild pricing and operating models for agentic AI - a sharp lens for the interview room.",
+      "url": "https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe",
+      "source": "Adobe / Fortune"
+    },
+    {
+      "id": "2026-12-17-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A working cyberdeck hides inside a Polly Pocket shell",
+      "why": "A custom heart-shaped keyboard PCB packs a Pi 4, screen and trackball into a toy case - proof tiny builds just need custom boards.",
+      "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-12-17-5",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Dinkelbach's algorithm turns 'best ratio' problems into easy ones",
+      "why": "Minimizing a ratio like cost over profit becomes a sequence of simple feasibility checks - handy for minimum-ratio-cycle problems.",
+      "url": "https://mirror.codeforces.com/topic/152649/en2",
+      "source": "Codeforces (Trick Bites series)"
+    },
+    {
+      "id": "2026-12-17-6",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "A 20-minute workout protects memory after an all-nighter almost as well as a nap",
-      "why": "McGill found exercise and naps protect memory via different brain routes - pull an all-nighter, and a quick workout still helps.",
-      "url": "https://www.psypost.org/a-20-minute-workout-protects-memory-after-sleep-loss-just-as-well-as-a-90-minute-nap/",
-      "source": "PsyPost (PNAS)"
+      "title": "Chronic stress rewires rat brains toward habit over choice",
+      "why": "Stressed rats kept old habits even after they stopped paying off - rehearse varied formats so pressure doesn't put you on autopilot.",
+      "url": "https://www.the-scientist.com/stressed-brains-rely-on-habit-43994",
+      "source": "The Scientist (Science journal, Costa lab)"
     },
     {
-      "id": "2026-12-16-4",
+      "id": "2026-12-17-7",
       "tag": "Tools",
       "kind": "news",
-      "title": "Espressif's open framework turns a $3 chip into a chat-programmable AI agent",
-      "why": "Describe what a device should do in plain language and it writes and loads that behavior itself - cheap, fast IoT prototyping.",
-      "url": "https://github.com/espressif/esp-claw",
-      "source": "GitHub (Espressif)"
+      "title": "A RISC-V chip's video input doubles as a software-radio front end",
+      "why": "SDR32 repurposes a microcontroller's camera-capture peripheral for high-speed sampling, skipping the FPGA most SDR projects need.",
+      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "source": "Hackaday"
     },
     {
-      "id": "2026-12-16-5",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "A 16,000-person meta-analysis says going first in a negotiation usually wins",
-      "why": "A meta-analysis of 90 studies found well-prepared first offers win 81% of the time - but know when a high number backfires.",
-      "url": "https://esmt.berlin/about/press/esmt-berlin-study-what-makes-first-offer-successful-negotiations",
-      "source": "ESMT Berlin (Organizational Behavior and Human Decision Processes)"
-    },
-    {
-      "id": "2026-12-16-6",
+      "id": "2026-12-17-8",
       "tag": "Research",
       "kind": "news",
-      "title": "A lazy-propagation trick lets DSU bulk-update whole sets, not just merge them",
-      "why": "Piggybacking lazy addition on union-find turns a classic data structure into one that handles group-wide updates for free.",
-      "url": "https://codeforces.com/blog/entry/148215",
-      "source": "Codeforces (pcheloveks)"
+      "title": "A statistical fingerprint is catching fake random data in papers",
+      "why": "A scan matched raw 'data' in hundreds of papers, including Nature, to known RNG output - sanity-check datasets you trust.",
+      "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+      "source": "Hackaday (Blacklight.Science)"
     },
     {
-      "id": "2026-12-16-7",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A DESIGN.md file gives your coding agent an architecture rulebook to follow",
-      "why": "Document invariants, rejected approaches, and do-not-touch zones once - agents read it like any other file before refactoring.",
-      "url": "https://dev.to/hassann/what-is-designmd-for-coding-agents-21ah",
-      "source": "Apidog (via dev.to)"
-    },
-    {
-      "id": "2026-12-16-8",
+      "id": "2026-12-17-9",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "Lifting doesn't just build muscle - it triggers a cleanup crew that repairs it",
-      "why": "A Nature Communications study found resistance training switches on an autophagy-based repair network - don't fear planned deloads.",
-      "url": "https://uni-freiburg.de/en/resistance-training-activates-the-muscle-repair-machinery/",
-      "source": "University of Freiburg (Nature Communications)"
+      "evidence": "moderate",
+      "title": "A 30-year study finds a strength-training sweet spot, not a ceiling",
+      "why": "90-120 minutes a week of lifting tracked the lowest mortality risk in 147,000 adults - more wasn't better, but wasn't worse.",
+      "url": "https://doi.org/10.1136/bjsports-2025-110503",
+      "source": "British Journal of Sports Medicine"
     },
     {
-      "id": "2026-12-16-9",
+      "id": "2026-12-17-10",
       "tag": "Tools",
       "kind": "news",
-      "title": "fzf's new flag keeps your selections intact across a live-reloading list",
-      "why": "--track --id-nth keeps the right rows selected even as a live list refreshes - handy for picking a process to kill.",
-      "url": "https://junegunn.github.io/fzf/releases/0.71.0",
-      "source": "fzf release notes"
-    },
-    {
-      "id": "2026-12-16-10",
-      "tag": "India",
-      "kind": "news",
-      "title": "How Razorpay survives a database going down mid-IPL-match payment spike",
-      "why": "Automated failover, load shedding, and refresh-ahead caches keep checkouts alive during outages - a real resilience playbook.",
-      "url": "https://analyticsindiamag.com/ai-features/inside-razorpays-engineering-behind-billions-of-transactions",
-      "source": "Analytics India Magazine"
+      "title": "One eBPF command shows exactly which file call is failing",
+      "why": "opensnoop-bpfcc prints every open() a process makes, success or fail, with the error code - faster than guessing at vague errors.",
+      "url": "https://itsfoss.com/ebpf-sysadmin-tools/",
+      "source": "It's FOSS"
     }
   ]
 }
