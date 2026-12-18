@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
-      "id": "2026-12-17-1",
+      "id": "2026-12-18-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A reused task pool trains terminal agents for $335, not $6,400",
-      "why": "TMin keeps 64 tasks on repeat instead of sampling fresh ones, cutting RL cost 20x and making reward-hacking study affordable.",
-      "url": "https://arxiv.org/abs/2612.04874",
-      "source": "arXiv (UNC Chapel Hill, Microsoft Research)"
+      "title": "A tiny selector learns which KV-cache blocks are worth recomputing",
+      "why": "CacheWeave recovers 98%+ of accuracy while cutting first-token latency up to 16x - a clever pattern for faster agent pipelines.",
+      "url": "https://arxiv.org/abs/2611.01735",
+      "source": "arXiv (EPFL, independent researchers)"
     },
     {
-      "id": "2026-12-17-2",
+      "id": "2026-12-18-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "This ESP32 coaster nags you to drink water only when you're ignoring it",
-      "why": "An IR sensor detects your cup, then escalates light and vibration every 15 minutes - a weekend build for forgetting to hydrate.",
-      "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+      "title": "An ESP32 makes a Stadia controller pretend to be an Xbox pad",
+      "why": "Spoofing the controller's USB identity fixes what generic Bluetooth support can't - it unlocks rumble and game compatibility.",
+      "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
       "source": "Hackaday"
     },
     {
-      "id": "2026-12-17-3",
+      "id": "2026-12-18-3",
       "tag": "ISB",
       "kind": "news",
-      "title": "Adobe, Coca-Cola and Walmart are swapping CEOs for the same AI reason",
-      "why": "Boards now pick leaders who can rebuild pricing and operating models for agentic AI - a sharp lens for the interview room.",
-      "url": "https://blog.adobe.com/en/publish/2026/12/01/building-the-next-chapter-of-adobe",
-      "source": "Adobe / Fortune"
+      "title": "Reframing nerves as excitement beats trying to stay calm",
+      "why": "A Harvard study found telling yourself 'I'm excited' before a stressful task beats 'calm down' - try it right before you walk in.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety.aspx",
+      "source": "APA (Journal of Experimental Psychology: General, Alison Wood Brooks / HBS)"
     },
     {
-      "id": "2026-12-17-4",
+      "id": "2026-12-18-4",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A chain of small parsing quirks turned into a one-request IIS hack",
+      "why": "NemesIIS strings four systems' mismatched path handling into pre-auth code execution - fuzz every layer, not just one.",
+      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "source": "Hackaday (This Week in Security)"
+    },
+    {
+      "id": "2026-12-18-5",
       "tag": "Tools",
       "kind": "news",
-      "title": "A working cyberdeck hides inside a Polly Pocket shell",
-      "why": "A custom heart-shaped keyboard PCB packs a Pi 4, screen and trackball into a toy case - proof tiny builds just need custom boards.",
-      "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+      "title": "A WWII-era volt meter now shows live WiFi signal strength",
+      "why": "An Arduino Nano reads a log-amp RF chip and drives a vintage analog needle - an old meter plus one chip beats a digital display for charm.",
+      "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
       "source": "Hackaday"
     },
     {
-      "id": "2026-12-17-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Dinkelbach's algorithm turns 'best ratio' problems into easy ones",
-      "why": "Minimizing a ratio like cost over profit becomes a sequence of simple feasibility checks - handy for minimum-ratio-cycle problems.",
-      "url": "https://mirror.codeforces.com/topic/152649/en2",
-      "source": "Codeforces (Trick Bites series)"
-    },
-    {
-      "id": "2026-12-17-6",
+      "id": "2026-12-18-6",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Chronic stress rewires rat brains toward habit over choice",
-      "why": "Stressed rats kept old habits even after they stopped paying off - rehearse varied formats so pressure doesn't put you on autopilot.",
-      "url": "https://www.the-scientist.com/stressed-brains-rely-on-habit-43994",
-      "source": "The Scientist (Science journal, Costa lab)"
+      "title": "Past roughly 1.6g of protein per kilogram, more stops building muscle",
+      "why": "A review of 49 trials plus a year-long study found a ceiling - past it, put extra effort into training, not another protein shake.",
+      "url": "https://nautil.us/protein-can-help-build-and-preserve-muscle-but-eating-more-has-its-limits-1286314/",
+      "source": "Nautilus / The Conversation (Teagasc nutrition research)"
     },
     {
-      "id": "2026-12-17-7",
-      "tag": "Tools",
+      "id": "2026-12-18-7",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A short workout rivaled a 90-minute nap for memory after no sleep",
+      "why": "In a 54-person trial, 20 minutes of cycling post-sleepless-night aided memory nearly as much as napping - a fallback before an exam.",
+      "url": "https://nautil.us/20-minutes-of-exercise-is-as-good-as-a-90-minute-nap-if-youre-sleep-deprived-1284348/",
+      "source": "Nautilus (PNAS study, McGill University)"
+    },
+    {
+      "id": "2026-12-18-8",
+      "tag": "Research",
       "kind": "news",
-      "title": "A RISC-V chip's video input doubles as a software-radio front end",
-      "why": "SDR32 repurposes a microcontroller's camera-capture peripheral for high-speed sampling, skipping the FPGA most SDR projects need.",
-      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "title": "Turning a slow inner loop into a hashmap lookup is the real CP trick",
+      "why": "A fresh tricks post's best part: map each constraint size to a complexity budget, then swap repeated work for a prefix-sum lookup table.",
+      "url": "https://codeforces.com/blog/entry/159900",
+      "source": "Codeforces"
+    },
+    {
+      "id": "2026-12-18-9",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Ultrasound could replace light sensors for wrist heart-rate tracking",
+      "why": "Sound penetrates deeper than light and ignores skin tone - this prototype runs its signal processing on a plain Cortex-M4 chip.",
+      "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
       "source": "Hackaday"
     },
     {
-      "id": "2026-12-17-8",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A statistical fingerprint is catching fake random data in papers",
-      "why": "A scan matched raw 'data' in hundreds of papers, including Nature, to known RNG output - sanity-check datasets you trust.",
-      "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
-      "source": "Hackaday (Blacklight.Science)"
-    },
-    {
-      "id": "2026-12-17-9",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A 30-year study finds a strength-training sweet spot, not a ceiling",
-      "why": "90-120 minutes a week of lifting tracked the lowest mortality risk in 147,000 adults - more wasn't better, but wasn't worse.",
-      "url": "https://doi.org/10.1136/bjsports-2025-110503",
-      "source": "British Journal of Sports Medicine"
-    },
-    {
-      "id": "2026-12-17-10",
+      "id": "2026-12-18-10",
       "tag": "Tools",
       "kind": "news",
-      "title": "One eBPF command shows exactly which file call is failing",
-      "why": "opensnoop-bpfcc prints every open() a process makes, success or fail, with the error code - faster than guessing at vague errors.",
-      "url": "https://itsfoss.com/ebpf-sysadmin-tools/",
-      "source": "It's FOSS"
+      "title": "One command answers \"what's using this port\" instantly",
+      "why": "lsof -i :443 names the exact process bound to a port in one line - faster than guessing which service is hogging it mid-debug.",
+      "url": "https://selfh.st/command-line-corner/",
+      "source": "Self-Host Weekly (Command Line Corner)"
     }
   ]
 }
