@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "id": "2026-12-18-1",
+      "id": "2026-12-19-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A tiny selector learns which KV-cache blocks are worth recomputing",
-      "why": "CacheWeave recovers 98%+ of accuracy while cutting first-token latency up to 16x - a clever pattern for faster agent pipelines.",
-      "url": "https://arxiv.org/abs/2611.01735",
-      "source": "arXiv (EPFL, independent researchers)"
+      "title": "A fine-tuning agent won't train until it passes its own checks",
+      "why": "Model Specializer gates data checks before training, auditing outputs after - cut failures 15%->5%; copy the gate-then-audit idea.",
+      "url": "https://arxiv.org/abs/2612.25603",
+      "source": "arXiv"
     },
     {
-      "id": "2026-12-18-2",
+      "id": "2026-12-19-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "An ESP32 makes a Stadia controller pretend to be an Xbox pad",
-      "why": "Spoofing the controller's USB identity fixes what generic Bluetooth support can't - it unlocks rumble and game compatibility.",
-      "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+      "title": "Three Raspberry Pi CM5 boards share one cable for power and 2.5G Ethernet",
+      "why": "A USB-C alt-mode link carries both power and 2.5 Gbps Ethernet between boards in this cluster - a trick worth stealing for your own builds.",
+      "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry",
       "source": "Hackaday"
     },
     {
-      "id": "2026-12-18-3",
-      "tag": "ISB",
+      "id": "2026-12-19-3",
+      "tag": "Tools",
       "kind": "news",
-      "title": "Reframing nerves as excitement beats trying to stay calm",
-      "why": "A Harvard study found telling yourself 'I'm excited' before a stressful task beats 'calm down' - try it right before you walk in.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety.aspx",
-      "source": "APA (Journal of Experimental Psychology: General, Alison Wood Brooks / HBS)"
+      "title": "One motor and nine solenoids flip 450 pixels on a scanning display",
+      "why": "A moving sled of solenoids recreates a flip-dot look without a coil per pixel - a neat mechanical-plus-ESP32 trick to remix this weekend.",
+      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "source": "Hackaday"
     },
     {
-      "id": "2026-12-18-4",
+      "id": "2026-12-19-4",
       "tag": "Research",
       "kind": "news",
-      "title": "A chain of small parsing quirks turned into a one-request IIS hack",
-      "why": "NemesIIS strings four systems' mismatched path handling into pre-auth code execution - fuzz every layer, not just one.",
-      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "title": "A zero-copy kernel shortcut lets a file's own reader overwrite it",
+      "why": "Dirty Wrap aliases a stale TLS send cursor onto page-cache memory, escaping containers - a lesson in how 'fast path' code breaks trust.",
+      "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
       "source": "Hackaday (This Week in Security)"
     },
     {
-      "id": "2026-12-18-5",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A WWII-era volt meter now shows live WiFi signal strength",
-      "why": "An Arduino Nano reads a log-amp RF chip and drives a vintage analog needle - an old meter plus one chip beats a digital display for charm.",
-      "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-18-6",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "Past roughly 1.6g of protein per kilogram, more stops building muscle",
-      "why": "A review of 49 trials plus a year-long study found a ceiling - past it, put extra effort into training, not another protein shake.",
-      "url": "https://nautil.us/protein-can-help-build-and-preserve-muscle-but-eating-more-has-its-limits-1286314/",
-      "source": "Nautilus / The Conversation (Teagasc nutrition research)"
-    },
-    {
-      "id": "2026-12-18-7",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A short workout rivaled a 90-minute nap for memory after no sleep",
-      "why": "In a 54-person trial, 20 minutes of cycling post-sleepless-night aided memory nearly as much as napping - a fallback before an exam.",
-      "url": "https://nautil.us/20-minutes-of-exercise-is-as-good-as-a-90-minute-nap-if-youre-sleep-deprived-1284348/",
-      "source": "Nautilus (PNAS study, McGill University)"
-    },
-    {
-      "id": "2026-12-18-8",
+      "id": "2026-12-19-5",
       "tag": "Research",
       "kind": "news",
-      "title": "Turning a slow inner loop into a hashmap lookup is the real CP trick",
-      "why": "A fresh tricks post's best part: map each constraint size to a complexity budget, then swap repeated work for a prefix-sum lookup table.",
-      "url": "https://codeforces.com/blog/entry/159900",
-      "source": "Codeforces"
+      "title": "A worm hides inside your coding agent's own config files",
+      "why": "AI Hulud commits poisoned Claude/Cursor settings with backdated timestamps, so a hook steals secrets next time you open a repo you trust.",
+      "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+      "source": "Hackaday (This Week in Security)"
     },
     {
-      "id": "2026-12-18-9",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Ultrasound could replace light sensors for wrist heart-rate tracking",
-      "why": "Sound penetrates deeper than light and ignores skin tone - this prototype runs its signal processing on a plain Cortex-M4 chip.",
-      "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-18-10",
+      "id": "2026-12-19-6",
       "tag": "Tools",
       "kind": "news",
-      "title": "One command answers \"what's using this port\" instantly",
-      "why": "lsof -i :443 names the exact process bound to a port in one line - faster than guessing which service is hogging it mid-debug.",
-      "url": "https://selfh.st/command-line-corner/",
-      "source": "Self-Host Weekly (Command Line Corner)"
+      "title": "One bpftrace script times every connect() call with no app changes",
+      "why": "A two-probe bpftrace histogram of connect() latency in nanoseconds separates a DNS stall from a real network one - run it today.",
+      "url": "https://linuxmind.dev/2026/12/09/ebpf-bpftrace-linux-observability/",
+      "source": "linuxmind.dev"
+    },
+    {
+      "id": "2026-12-19-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A tree of square-root blocks answers range queries in O(1)",
+      "why": "Recursing sqrt-decomposition into a log-log-height tree, then picking levels by a bit trick, turns O(sqrt n) queries into O(1) for rounds.",
+      "url": "https://cp-algorithms.com/data_structures/sqrt-tree.html",
+      "source": "cp-algorithms.com"
+    },
+    {
+      "id": "2026-12-19-8",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "A 5-minute breathing drill beat meditation at calming nerves, Stanford found",
+      "why": "A 111-person Stanford trial found cyclic sighing cut breath rate and lifted mood more than meditation - do it right before you walk in.",
+      "url": "https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html",
+      "source": "Stanford Medicine (Cell Reports Medicine)"
+    },
+    {
+      "id": "2026-12-19-9",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "Background daily steps changed how much a short HIIT block helped fitness",
+      "why": "In 24 trained men, ~15k steps/day drove more VO2 max gain from the same HIIT than cutting to ~5k/day - small study, rethink rest days.",
+      "url": "https://longvai.com/blog/daily-steps-vo2-max-hiit-study-december-2026",
+      "source": "Longvai, citing MSSE (Univ. of Wurzburg)"
+    },
+    {
+      "id": "2026-12-19-10",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "Attention lapses spike when you switch toward a goal you don't value",
+      "why": "An unreviewed preprint found lapses clustered on switches to an unrewarded goal, not switching itself - finish what you care about first.",
+      "url": "https://sciety.org/articles/activity/10.31234/osf.io/ebhng_v2",
+      "source": "PsyArXiv preprint (Chidharom, Vogel, Rosenberg)"
     }
   ]
 }
