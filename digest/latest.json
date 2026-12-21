@@ -1,108 +1,97 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "2026-12-20-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A hobbyist built a real 5G-labelled network from an SDR and open source",
-      "why": "DECT NR+ on a Zynq SDR plus nRF9151 clients shows real 5G is buildable from commodity parts and a fixed FPGA timing bug.",
-      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-20-2",
+      "id": "2026-12-21-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A 4-bit quantized speech model now transcribes live inside a browser tab",
-      "why": "A 933MB ASR model shrunk to 290MB and quantized to 4-bit runs real-time transcription in Mobile Safari - a portable AI recipe to copy.",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "source": "Simon Willison's Weblog"
+      "title": "Google engineers treat the LLM prompt cache as a first-class object",
+      "why": "A FRAME.md format pins your system prompt and tools so repeat API calls reuse cache instead of silently paying full price.",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "source": "arXiv (Google)"
     },
     {
-      "id": "2026-12-20-3",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "Zomato's parent calls food-delivery's growth spurt a subsidy sugar rush",
-      "why": "Eternal's CFO argues marketplace delivery can't profit on a cheap order - a sharp unit-economics point for a case or strategy question.",
-      "url": "https://inc42.com/buzz/eternal-cfo-calls-food-delivery-growth-a-subsidy-fuelled-sugar-rush/",
-      "source": "Inc42"
-    },
-    {
-      "id": "2026-12-20-4",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "Choosing to wrestle with hard material beats being forced to, study finds",
-      "why": "Kyushu Univ.: students who chose to explain tricky sentences understood more than those assigned the task - don't skip the hard material.",
-      "url": "https://www.eurekalert.org/news-releases/1153160",
-      "source": "Kyushu University (Acta Psychologica)"
-    },
-    {
-      "id": "2026-12-20-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Fake MCP servers on GitHub run malware the moment your agent starts them",
-      "why": "Lookalike crypto-exchange MCP tools install a stealer only when loaded by Claude, Cursor or Cline - vet any MCP config before you trust it.",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "source": "The Hacker News (via Apiiro)"
-    },
-    {
-      "id": "2026-12-20-6",
+      "id": "2026-12-21-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "One rotary knob plus a press-count trick replaces a row of media keys",
-      "why": "A Pi Pico 2 in a salvaged e-stop housing sends volume by turn and cut/paste/type-my-address by press count - an easy weekend clone.",
-      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
-      "source": "Hackaday"
+      "title": "A Vite dev-server flaw let one HTTP request plant malware on dev boxes",
+      "why": "Unescaped virtual-module IDs let attackers hijack Vite's dev server for RCE - never bind it beyond localhost, and patch now.",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-vite-cve-2026-140097-dev-server-exploitati/",
+      "source": "Cloud Security Alliance Labs"
     },
     {
-      "id": "2026-12-20-7",
+      "id": "2026-12-21-3",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "Big review of rest-between-sets studies finds no clear strength winner",
-      "why": "21 trials spanning 20-300s rest show no consistent strength edge from longer rest - rest only as long as it takes to hit your numbers.",
-      "url": "https://news-medical.net/news/20261209/Does-resting-longer-between-sets-really-make-you-stronger.aspx",
-      "source": "News-Medical.net, citing Frontiers in Physiology"
+      "evidence": "early",
+      "title": "After one bad night, it's your brain's throttle that fails, not your muscles",
+      "why": "Sleep loss left 35 men's muscles fine but scrambled brain wiring, cutting effort - protect sleep before hard sessions, not just rest days.",
+      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
+      "source": "PsyPost, citing International Journal of Psychophysiology"
     },
     {
-      "id": "2026-12-20-8",
+      "id": "2026-12-21-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "An ESP32 and a custom PCB make a pocket random-flashcard shuffler",
+      "why": "Shake a 3D-printed box and an ePaper screen shows a random card from 20,000 - swap in your own flashcards or game art.",
+      "url": "https://www.hackster.io/news/catch-em-all-with-an-esp32-b8e7e552f19c",
+      "source": "Hackster.io"
+    },
+    {
+      "id": "2026-12-21-5",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "TCS and Infosys are placing opposite bets on who owns the AI stack",
+      "why": "One is buying AI compute, the other rents orchestration on partner models - a clean case study in asset-heavy vs asset-light strategy.",
+      "url": "https://analyticsindiamag.com/it-services/inside-the-ai-cold-war-between-tcs-and-infosys",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "id": "2026-12-21-6",
       "tag": "Research",
       "kind": "news",
-      "title": "Sorting values before inserting turns a merge sort tree into a speed trick",
-      "why": "Pre-sort values before building the tree and every node's list comes out sorted for free - swap binary search for two pointers offline.",
-      "url": "https://codeforces.com/blog/entry/85513",
+      "title": "The real CP skill is spotting which loop is secretly a lookup",
+      "why": "A constraints-to-complexity cheat sheet plus prefix-sum-as-hashmap turns O(n^2) scans into O(n) - and flags overflow and anti-hash traps.",
+      "url": "https://codeforces.com/blog/entry/159900",
       "source": "Codeforces"
     },
     {
-      "id": "2026-12-20-9",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A deleted file someone's still reading isn't actually gone yet",
-      "why": "Find the PID holding it open with lsof +L1, then cp /proc/PID/fd/FD to a new file - recovers it before the space is ever freed.",
-      "url": "https://tecmint.com/recover-deleted-file-linux",
-      "source": "Tecmint"
+      "id": "2026-12-21-7",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "Too much training may age your skin and organs through one hidden protein",
+      "why": "In mice, hard exercise raised muscle acid that released EPDR1 and aged other tissues - early evidence, but moderate beats maxing volume.",
+      "url": "https://www.mindbodygreen.com/articles/this-common-exercise-habit-may-accelerate-cellular-aging-study-finds",
+      "source": "mindbodygreen"
     },
     {
-      "id": "2026-12-20-10",
+      "id": "2026-12-21-8",
+      "tag": "India",
+      "kind": "news",
+      "title": "Razorpay lets a gradient-boosted model pick your payment route live",
+      "why": "A weekly-retrained router with a rule-based fallback and SHAP explanations reportedly beats static routing by 4-5 points of success rate.",
+      "url": "https://analyticsindiamag.com/ai-features/inside-razorpays-engineering-behind-billions-of-transactions",
+      "source": "Analytics India Magazine"
+    },
+    {
+      "id": "2026-12-21-9",
       "tag": "Tools",
       "kind": "news",
-      "title": "Someone got stock macOS booting, slowly, on an $80 Raspberry Pi",
-      "why": "ProjectMalum runs real macOS on a Pi 5 via a binary translation layer - laggy today, but the repo's open if you want to help it fly.",
-      "url": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
-      "source": "Hackaday"
+      "title": "A dad built his kids a Pi 5 console that only unlocks pre-2000 games",
+      "why": "NFC tags load the game and save state, a second tag sets each kid's play-time limit - a clean template for an NFC-plus-Rust weekend build.",
+      "url": "https://www.hackster.io/news/this-dad-built-his-kids-a-retro-console-for-responsible-gaming-4951a601340a",
+      "source": "Hackster.io"
+    },
+    {
+      "id": "2026-12-21-10",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "execsnoop catches the short-lived processes that ps always misses",
+      "why": "One eBPF one-liner traces every exec() as it happens, catching fleeting cron jobs and forking children a plain ps snapshot can't.",
+      "url": "https://itsfoss.com/ebpf-sysadmin-tools/",
+      "source": "It's FOSS"
     }
-  ],
-  "drill": {
-    "q": "Which claim in item 1 is the weakest?",
-    "options": [
-      "\"a real 5G-labelled network from an SDR and open source\"",
-      "\"DECT NR+ on a Zynq SDR plus nRF9151 clients\"",
-      "\"real 5G is buildable from commodity parts\"",
-      "\"a fixed FPGA timing bug\""
-    ],
-    "answer": 2,
-    "why": "DECT NR+ is a separate standard built for private/industrial use that just carries a '5G' label - it isn't the cellular 5G NR that phones actually use, so calling it 'real 5G' overstates what was built."
-  }
+  ]
 }
