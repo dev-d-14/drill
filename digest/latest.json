@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "id": "2026-12-21-1",
+      "id": "2026-12-22-1",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "An ESP32's Wi-Fi radio gets retuned into a cordless-phone base station",
+      "why": "A $5 board turns its Wi-Fi radio into a software radio for DECT phones - a template for SDR hacks on hardware you already own.",
+      "url": "https://www.promptzone.com/zuzanna_wang/esp-dect-llm-written-code-turns-a-5-esp32-s3-into-a-dect-base-station-4gpe",
+      "source": "PromptZone"
+    },
+    {
+      "id": "2026-12-22-2",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Claude Code now places parts and checks a PCB design inside KiCad",
+      "why": "An open MCP server lets Claude edit real KiCad files - it built a clean buck-converter board but still made wiring mistakes.",
+      "url": "https://jlcpcb.com/blog/kicad-mcp-how-to-design-a-pcb-with-claude-code",
+      "source": "JLCPCB Blog"
+    },
+    {
+      "id": "2026-12-22-3",
       "tag": "AI",
       "kind": "news",
-      "title": "Google engineers treat the LLM prompt cache as a first-class object",
-      "why": "A FRAME.md format pins your system prompt and tools so repeat API calls reuse cache instead of silently paying full price.",
-      "url": "https://arxiv.org/abs/2612.25352",
-      "source": "arXiv (Google)"
+      "title": "CMU and NVIDIA train LLMs to judge research, not just write code",
+      "why": "Papers become graded research-judgment tasks like spotting a gap or picking a method - training reward signals without running any code.",
+      "url": "https://arxiv.org/pdf/2612.15445",
+      "source": "arXiv (CMU, NVIDIA)"
     },
     {
-      "id": "2026-12-21-2",
+      "id": "2026-12-22-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "A Vite dev-server flaw let one HTTP request plant malware on dev boxes",
-      "why": "Unescaped virtual-module IDs let attackers hijack Vite's dev server for RCE - never bind it beyond localhost, and patch now.",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-vite-cve-2026-140097-dev-server-exploitati/",
-      "source": "Cloud Security Alliance Labs"
+      "title": "Fake forks of coding-agent skills hid a credential-stealing trojan",
+      "why": "500+ GitHub forks bundled a renamed signed updater that sideloads a malicious DLL - vet any agent skill before you install it.",
+      "url": "https://corgea.com/research/trojanpony-fake-coding-agent-skills-mopsstealer-december-2026",
+      "source": "Corgea Research"
     },
     {
-      "id": "2026-12-21-3",
+      "id": "2026-12-22-5",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "After one bad night, it's your brain's throttle that fails, not your muscles",
-      "why": "Sleep loss left 35 men's muscles fine but scrambled brain wiring, cutting effort - protect sleep before hard sessions, not just rest days.",
-      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
-      "source": "PsyPost, citing International Journal of Psychophysiology"
+      "evidence": "strong",
+      "title": "A hard 20-minute workout protects memory nearly as well as a nap",
+      "why": "After 30 sleepless hours, vigorous cycling matched a 90-minute nap for memory retention - useful when you can't nap before an exam.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+      "source": "ScienceDaily, citing PNAS (McGill University)"
     },
     {
-      "id": "2026-12-21-4",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "An ESP32 and a custom PCB make a pocket random-flashcard shuffler",
-      "why": "Shake a 3D-printed box and an ePaper screen shows a random card from 20,000 - swap in your own flashcards or game art.",
-      "url": "https://www.hackster.io/news/catch-em-all-with-an-esp32-b8e7e552f19c",
-      "source": "Hackster.io"
-    },
-    {
-      "id": "2026-12-21-5",
+      "id": "2026-12-22-6",
       "tag": "ISB",
       "kind": "news",
-      "title": "TCS and Infosys are placing opposite bets on who owns the AI stack",
-      "why": "One is buying AI compute, the other rents orchestration on partner models - a clean case study in asset-heavy vs asset-light strategy.",
-      "url": "https://analyticsindiamag.com/it-services/inside-the-ai-cold-war-between-tcs-and-infosys",
-      "source": "Analytics India Magazine"
+      "title": "Relabeling exam nerves as readiness, not threat, raises performance",
+      "why": "A classroom trial found reframing stress arousal as helpful cut anxiety and lifted scores - try it before your ISB panel starts.",
+      "url": "https://www.rochester.edu/newscenter/good-stress-response-benefits-488912/",
+      "source": "University of Rochester, citing Jamieson et al."
     },
     {
-      "id": "2026-12-21-6",
-      "tag": "Research",
-      "kind": "news",
-      "title": "The real CP skill is spotting which loop is secretly a lookup",
-      "why": "A constraints-to-complexity cheat sheet plus prefix-sum-as-hashmap turns O(n^2) scans into O(n) - and flags overflow and anti-hash traps.",
-      "url": "https://codeforces.com/blog/entry/159900",
-      "source": "Codeforces"
-    },
-    {
-      "id": "2026-12-21-7",
+      "id": "2026-12-22-7",
       "tag": "Science",
       "kind": "science",
-      "evidence": "early",
-      "title": "Too much training may age your skin and organs through one hidden protein",
-      "why": "In mice, hard exercise raised muscle acid that released EPDR1 and aged other tissues - early evidence, but moderate beats maxing volume.",
-      "url": "https://www.mindbodygreen.com/articles/this-common-exercise-habit-may-accelerate-cellular-aging-study-finds",
-      "source": "mindbodygreen"
+      "evidence": "moderate",
+      "title": "A review of 21 strength trials found no clear edge to longer rest",
+      "why": "Evidence that longer rest between sets builds more strength is weak and inconsistent - rest by how you feel, not a rigid timer.",
+      "url": "https://www.news-medical.net/news/20261209/Does-resting-longer-between-sets-really-make-you-stronger.aspx",
+      "source": "News-Medical, citing Frontiers in Physiology"
     },
     {
-      "id": "2026-12-21-8",
-      "tag": "India",
-      "kind": "news",
-      "title": "Razorpay lets a gradient-boosted model pick your payment route live",
-      "why": "A weekly-retrained router with a rule-based fallback and SHAP explanations reportedly beats static routing by 4-5 points of success rate.",
-      "url": "https://analyticsindiamag.com/ai-features/inside-razorpays-engineering-behind-billions-of-transactions",
-      "source": "Analytics India Magazine"
-    },
-    {
-      "id": "2026-12-21-9",
+      "id": "2026-12-22-8",
       "tag": "Tools",
       "kind": "news",
-      "title": "A dad built his kids a Pi 5 console that only unlocks pre-2000 games",
-      "why": "NFC tags load the game and save state, a second tag sets each kid's play-time limit - a clean template for an NFC-plus-Rust weekend build.",
-      "url": "https://www.hackster.io/news/this-dad-built-his-kids-a-retro-console-for-responsible-gaming-4951a601340a",
-      "source": "Hackster.io"
-    },
-    {
-      "id": "2026-12-21-10",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "execsnoop catches the short-lived processes that ps always misses",
-      "why": "One eBPF one-liner traces every exec() as it happens, catching fleeting cron jobs and forking children a plain ps snapshot can't.",
-      "url": "https://itsfoss.com/ebpf-sysadmin-tools/",
+      "title": "One 'mv --exchange' call atomically swaps two files, no temp file",
+      "why": "Replaces the classic three-move config-swap dance with one atomic kernel call - no window where a file briefly doesn't exist.",
+      "url": "https://itsfoss.com/mv-exchange/",
       "source": "It's FOSS"
+    },
+    {
+      "id": "2026-12-22-9",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A monotonic deque keeps sliding-window max/min queries in O(1) each",
+      "why": "Maintaining a deque of candidates instead of rescanning turns an O(nk) window scan into O(n) - the base trick behind many CF problems.",
+      "url": "https://usaco.guide/gold/sliding",
+      "source": "USACO Guide"
+    },
+    {
+      "id": "2026-12-22-10",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A RISC-V chip's video input repurposed as a 20MHz radio front end",
+      "why": "SDR32 skips the usual FPGA, feeding a fast ADC straight into a microcontroller's video-in pins - still an early prototype.",
+      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "source": "Hackaday"
     }
   ]
 }
