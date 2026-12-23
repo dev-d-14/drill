@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "id": "2026-12-22-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "An ESP32's Wi-Fi radio gets retuned into a cordless-phone base station",
-      "why": "A $5 board turns its Wi-Fi radio into a software radio for DECT phones - a template for SDR hacks on hardware you already own.",
-      "url": "https://www.promptzone.com/zuzanna_wang/esp-dect-llm-written-code-turns-a-5-esp32-s3-into-a-dect-base-station-4gpe",
-      "source": "PromptZone"
-    },
-    {
-      "id": "2026-12-22-2",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Claude Code now places parts and checks a PCB design inside KiCad",
-      "why": "An open MCP server lets Claude edit real KiCad files - it built a clean buck-converter board but still made wiring mistakes.",
-      "url": "https://jlcpcb.com/blog/kicad-mcp-how-to-design-a-pcb-with-claude-code",
-      "source": "JLCPCB Blog"
-    },
-    {
-      "id": "2026-12-22-3",
+      "id": "2026-12-23-1",
       "tag": "AI",
       "kind": "news",
-      "title": "CMU and NVIDIA train LLMs to judge research, not just write code",
-      "why": "Papers become graded research-judgment tasks like spotting a gap or picking a method - training reward signals without running any code.",
-      "url": "https://arxiv.org/pdf/2612.15445",
-      "source": "arXiv (CMU, NVIDIA)"
+      "title": "A fine-tuning trick cuts memory enough to train on a Raspberry Pi",
+      "why": "LARS compresses training activations, not just weights, so long-context fine-tuning fits on tiny hardware.",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT CSAIL"
     },
     {
-      "id": "2026-12-22-4",
+      "id": "2026-12-23-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "Fake forks of coding-agent skills hid a credential-stealing trojan",
-      "why": "500+ GitHub forks bundled a renamed signed updater that sideloads a malicious DLL - vet any agent skill before you install it.",
-      "url": "https://corgea.com/research/trojanpony-fake-coding-agent-skills-mopsstealer-december-2026",
-      "source": "Corgea Research"
+      "title": "A laptop's motion sensors can be read like a hidden keylogger",
+      "why": "No permission prompt needed: typing vibrations picked up by the accelerometer decode to text at ~93% accuracy.",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "ds-kimi/keytremor (GitHub), via Hackaday"
     },
     {
-      "id": "2026-12-22-5",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "strong",
-      "title": "A hard 20-minute workout protects memory nearly as well as a nap",
-      "why": "After 30 sleepless hours, vigorous cycling matched a 90-minute nap for memory retention - useful when you can't nap before an exam.",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-      "source": "ScienceDaily, citing PNAS (McGill University)"
-    },
-    {
-      "id": "2026-12-22-6",
-      "tag": "ISB",
+      "id": "2026-12-23-3",
+      "tag": "Research",
       "kind": "news",
-      "title": "Relabeling exam nerves as readiness, not threat, raises performance",
-      "why": "A classroom trial found reframing stress arousal as helpful cut anxiety and lifted scores - try it before your ISB panel starts.",
-      "url": "https://www.rochester.edu/newscenter/good-stress-response-benefits-488912/",
-      "source": "University of Rochester, citing Jamieson et al."
+      "title": "A leftover cursor in Linux's kTLS code lets splice() hand out root",
+      "why": "A coalescing shortcut misplaces a bookkeeping cursor, so a later send() overwrites su in memory for root.",
+      "url": "https://agus.red/DirtyWrap",
+      "source": "agus.red, via Hackaday's security roundup"
     },
     {
-      "id": "2026-12-22-7",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A review of 21 strength trials found no clear edge to longer rest",
-      "why": "Evidence that longer rest between sets builds more strength is weak and inconsistent - rest by how you feel, not a rigid timer.",
-      "url": "https://www.news-medical.net/news/20261209/Does-resting-longer-between-sets-really-make-you-stronger.aspx",
-      "source": "News-Medical, citing Frontiers in Physiology"
-    },
-    {
-      "id": "2026-12-22-8",
+      "id": "2026-12-23-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "One 'mv --exchange' call atomically swaps two files, no temp file",
-      "why": "Replaces the classic three-move config-swap dance with one atomic kernel call - no window where a file briefly doesn't exist.",
-      "url": "https://itsfoss.com/mv-exchange/",
+      "title": "A blogger rebuilt his smart home by letting Claude Code write the rules",
+      "why": "Plain-language automations, a dew-point window check, and a watchdog for stuck sensors are patterns worth copying.",
+      "url": "https://korben.info/en/home-automation-mini-pc-claude-code.html",
+      "source": "Korben.info"
+    },
+    {
+      "id": "2026-12-23-5",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "One eBPF command shows the exact file a failing process choked on",
+      "why": "opensnoop-bpfcc lists every file a process tries to open and why, instead of guessing at a vague error.",
+      "url": "https://itsfoss.com/ebpf-sysadmin-tools/",
       "source": "It's FOSS"
     },
     {
-      "id": "2026-12-22-9",
+      "id": "2026-12-23-6",
       "tag": "Research",
       "kind": "news",
-      "title": "A monotonic deque keeps sliding-window max/min queries in O(1) each",
-      "why": "Maintaining a deque of candidates instead of rescanning turns an O(nk) window scan into O(n) - the base trick behind many CF problems.",
-      "url": "https://usaco.guide/gold/sliding",
-      "source": "USACO Guide"
+      "title": "A 32-bit boot-time seed was enough to crack WPA3 on millions of routers",
+      "why": "Summing two outputs of MediaTek's weak PRNG recovers the Wi-Fi session key in about 10 seconds of brute force.",
+      "url": "https://subjective.work/blog/saenguine/en.html",
+      "source": "subjective.work, via Hackaday's security roundup"
     },
     {
-      "id": "2026-12-22-10",
+      "id": "2026-12-23-7",
       "tag": "Research",
       "kind": "news",
-      "title": "A RISC-V chip's video input repurposed as a 20MHz radio front end",
-      "why": "SDR32 skips the usual FPGA, feeding a fast ADC straight into a microcontroller's video-in pins - still an early prototype.",
-      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-      "source": "Hackaday"
+      "title": "A zigzag sort order quietly speeds up Mo's algorithm",
+      "why": "Flipping right-pointer order on alternate query blocks nearly halves pointer movement at no complexity cost.",
+      "url": "https://codeforces.com/blog/entry/60832",
+      "source": "Codeforces (mbstu_nitai)"
+    },
+    {
+      "id": "2026-12-23-8",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "Timing a study cue to your inhale makes it easier to recall later",
+      "why": "Small EEG study: encoding during inhalation and processing during exhalation gave a modest recall edge.",
+      "url": "https://www.psypost.org/scientists-have-found-a-fascinating-link-between-breathing-and-memory/",
+      "source": "PsyPost, citing Journal of Neuroscience (LMU Munich)"
+    },
+    {
+      "id": "2026-12-23-9",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "Sports medicine's top US body says any resistance training beats none",
+      "why": "First update since 2009: hitting major muscles twice a week matters more than chasing a 'perfect' program.",
+      "url": "https://scitechdaily.com/scientists-reveal-the-simplest-rule-for-building-strength/",
+      "source": "SciTechDaily, citing an ACSM position stand (McMaster University)"
+    },
+    {
+      "id": "2026-12-23-10",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "A weirdly specific number anchors a negotiation harder than a round one",
+      "why": "Offering 5,818,614.76 instead of 5.8M read as expertise and won better deals in negotiation trials.",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/effective-negotiation-techniques-strive-for-a-precision-advantage",
+      "source": "Harvard Program on Negotiation, citing Loschelder et al."
     }
   ]
 }
