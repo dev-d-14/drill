@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "id": "2026-12-24-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Malware now hides inside your own trusted GitHub repo, not a package",
-      "why": "AI Hulud plants poisoned Claude/Cursor config files via stolen tokens \u2014 it triggers when you open the repo, not install anything.",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "source": "AIR Security, via Hackaday's security roundup"
-    },
-    {
-      "id": "2026-12-24-2",
+      "id": "2026-12-25-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A phone-sized model fine-tunes itself with no backprop at all",
-      "why": "Forward-only training on frozen SVD factors turns 6-23% task success into 89-100%, touching under 1% of the weights.",
-      "url": "https://arxiv.org/abs/2611.04797",
-      "source": "arXiv (UC Santa Barbara)"
+      "title": "One probe token now decides what a shared AI cache keeps or redoes",
+      "why": "AttuneKV halves multi-agent LLM memory and speeds first replies 3x by scoring just one token's attention.",
+      "url": "https://arxiv.org/abs/2612.37607",
+      "source": "arXiv"
     },
     {
-      "id": "2026-12-24-3",
+      "id": "2026-12-25-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A hobbyist turned one ESP32 radio into an actual LTE modem",
-      "why": "Syncing the ESP32's unstable clock to the live cell signal, not a crystal, is what makes a cheap SDR lock onto LTE.",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "GitHub (jonathanmuller/NoModem), via Hackaday"
+      "title": "A Raspberry Pi computer now fits inside a toy Polly Pocket case",
+      "why": "Its custom heart-shaped keyboard had ghost keypresses, fixed purely in firmware by swapping row and column logic.",
+      "url": "https://circuitdigest.com/news/polly-pocket-cyberdeck-turns-a-1980s-toy-into-a-raspberry-pi-4-computer",
+      "source": "CircuitDigest"
     },
     {
-      "id": "2026-12-24-4",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "One wiggling GPIO pin is tricking old TVs into showing color video",
-      "why": "The composite input's own resistor becomes a 1-bit DAC \u2014 a trick any ESP32 or cheap micro could copy this weekend.",
-      "url": "https://github.com/dukedougal/tellyboy",
-      "source": "GitHub (dukedougal/tellyboy), via Circuit Digest"
-    },
-    {
-      "id": "2026-12-24-5",
+      "id": "2026-12-25-3",
       "tag": "Research",
       "kind": "news",
-      "title": "A shrinking deque turns an O(nk) DP loop into a clean O(n)",
-      "why": "Dropping dominated states from a monotonic deque is the one-line fix that kills sliding-window DP's redundant rescans.",
-      "url": "https://codeforces.com/blog/entry/149664",
-      "source": "Codeforces (YazdanFC)"
+      "title": "A rocket's entire flight computer now fits on a fingernail-sized board",
+      "why": "AstroNav Nano cross-checks two sensors before firing the parachute charge, a pattern worth copying in any safety logic.",
+      "url": "https://circuitdigest.com/news/astronav-nano-squeezes-an-rp2350-rocket-flight-computer-onto-a-16-x-136-mm-board",
+      "source": "CircuitDigest"
     },
     {
-      "id": "2026-12-24-6",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "Pace, not step count, is what tracked with lower death risk",
-      "why": "A brisk half-hour mattered even on low-step days in 64,743 adults \u2014 walk faster on your study breaks, not just more.",
-      "url": "https://doi.org/10.1136/bjsports-2025-111173",
-      "source": "British Journal of Sports Medicine, via Newsweek"
+      "id": "2026-12-25-4",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Uneven block sizes make square-root decomposition 1.5x faster",
+      "why": "Shrinking blocks near the array's edges cuts query cost from about 3 root n to 2 root n, with no slower updates.",
+      "url": "https://codeforces.com/blog/entry/158794",
+      "source": "Codeforces (BLOBVISGOD)"
     },
     {
-      "id": "2026-12-24-7",
+      "id": "2026-12-25-5",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "systemd can now allow-list exactly which io_uring calls a service makes",
+      "why": "The new IOUringFilter= setting locks down a service's async I/O surface, handy against newer io_uring exploits.",
+      "url": "https://www.phoronix.com/news/systemd-263",
+      "source": "Phoronix"
+    },
+    {
+      "id": "2026-12-25-6",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A RISC-V chip's spare video input now powers a sharper RTL-SDR rival",
+      "why": "SDR32 swaps the usual FPGA for a dual-core RISC-V MCU's parallel video port, doubling SDR bandwidth to 20 MHz.",
+      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-12-25-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Batching, then fusing, then vectorizing cut one query another 10x",
+      "why": "A from-scratch Postgres-in-Rust demo shows exactly how batching, operator fusion and SIMD each strip off real time.",
+      "url": "https://malisper.me/how-we-made-postgres-hundreds-of-times-faster-the-query-engine/",
+      "source": "malisper.me"
+    },
+    {
+      "id": "2026-12-25-8",
       "tag": "Science",
       "kind": "science",
       "evidence": "early",
-      "title": "Short dopamine spikes make brief moments feel even shorter",
-      "why": "Sustained dopamine, not quick bursts, tracked with accurate time sense \u2014 steady focus may beat clock-watching in exams.",
-      "url": "https://www.eurekalert.org/news-releases/1155653",
-      "source": "EurekAlert, citing Brain (Wake Forest University)"
+      "title": "Attention flips on a 7-10 Hz rhythm, and distractions slip in on the dips",
+      "why": "You can't time the vulnerable window, so cut distractors outright, phone away and tabs closed, during study blocks.",
+      "url": "https://www.urmc.rochester.edu/news/publications/neuroscience/frequently-distracted",
+      "source": "University of Rochester Medical Center, citing PLOS Biology"
     },
     {
-      "id": "2026-12-24-8",
-      "tag": "Research",
-      "kind": "news",
-      "title": "An attacker's own leaky server exposed how it hit 81 US gov sites",
-      "why": "A publicly exposed staging server leaked the webshell keys and commands from an AI-assisted IIS breach spree.",
-      "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
-      "source": "Infrawatch, via Hackaday's security roundup"
+      "id": "2026-12-25-9",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "Protein supplements add just a few kg to lifts, mostly in the first 12 weeks",
+      "why": "A 23-trial review found the edge fades on longer blocks, so food-first protein plus consistent training still leads.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13710401",
+      "source": "Frontiers in Nutrition, via PMC"
     },
     {
-      "id": "2026-12-24-9",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "One xargs flag turns a slow shell loop into a parallel one",
-      "why": "xargs -P 0 -L1 runs every item at once instead of one by one \u2014 an instant speedup for any batch of independent files.",
-      "url": "https://www.gnu.org/software/findutils/manual/html_node/find_html/Controlling-Parallelism.html",
-      "source": "GNU findutils manual"
-    },
-    {
-      "id": "2026-12-24-10",
+      "id": "2026-12-25-10",
       "tag": "ISB",
       "kind": "news",
-      "title": "First impressions shape trust at work far more than your resume",
-      "why": "A 200-study meta-analysis found eye contact and warmth beat CV content for likability \u2014 worth more than polish in the room.",
-      "url": "https://www.hec.edu/en/news-room/new-hec-paris-research-reveals-how-strongly-first-impressions-shape-who-gets-opportunities-work",
-      "source": "HEC Paris, citing Personnel Psychology"
+      "title": "Flipkart's CEO exit shows how a parent company can set the terms",
+      "why": "Walmart delayed the IPO over profitability and a kickback probe, a real case of investor leverage worth citing in the room.",
+      "url": "https://inc42.com/features/newsmakers-of-2026-their-big-moves-and-bold-bets-defined-the-year/",
+      "source": "Inc42"
     }
   ]
 }
