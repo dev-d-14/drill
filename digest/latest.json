@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "id": "2026-12-25-1",
+      "id": "2026-12-26-1",
       "tag": "AI",
       "kind": "news",
-      "title": "One probe token now decides what a shared AI cache keeps or redoes",
-      "why": "AttuneKV halves multi-agent LLM memory and speeds first replies 3x by scoring just one token's attention.",
-      "url": "https://arxiv.org/abs/2612.37607",
-      "source": "arXiv"
+      "title": "A space-bound neural net learns to notice and repair its own flipped bits",
+      "why": "Projection Healing trains models to flag and fix radiation-flipped weight bits live, no backup chip needed.",
+      "url": "https://arxiv.org/pdf/2610.27621",
+      "source": "arXiv (Ma & Bloom, UC Berkeley)"
     },
     {
-      "id": "2026-12-25-2",
+      "id": "2026-12-26-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A Raspberry Pi computer now fits inside a toy Polly Pocket case",
-      "why": "Its custom heart-shaped keyboard had ghost keypresses, fixed purely in firmware by swapping row and column logic.",
-      "url": "https://circuitdigest.com/news/polly-pocket-cyberdeck-turns-a-1980s-toy-into-a-raspberry-pi-4-computer",
-      "source": "CircuitDigest"
+      "title": "Swapping a straight quote for a curly one flipped an AI-detector's verdict",
+      "why": "A 3-month teardown shows Pangram's AI score swinging wildly on typos, dates, and copy-paste formatting.",
+      "url": "https://explainx.ai/blog/xda-conway-pangram-false-positives-three-month-investigation-1-in-10000-claimed-vs-verified-december-2026",
+      "source": "XDA Developers, via explainx.ai"
     },
     {
-      "id": "2026-12-25-3",
+      "id": "2026-12-26-3",
       "tag": "Research",
       "kind": "news",
-      "title": "A rocket's entire flight computer now fits on a fingernail-sized board",
-      "why": "AstroNav Nano cross-checks two sensors before firing the parachute charge, a pattern worth copying in any safety logic.",
-      "url": "https://circuitdigest.com/news/astronav-nano-squeezes-an-rp2350-rocket-flight-computer-onto-a-16-x-136-mm-board",
-      "source": "CircuitDigest"
+      "title": "A fake 'nix-update' service quietly ran a tunneling backdoor for days",
+      "why": "A NixOS user's forensic teardown of a disguised systemd timer is a reminder to watch unmanaged user units.",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "NixOS Discourse"
     },
     {
-      "id": "2026-12-25-4",
-      "tag": "Research",
+      "id": "2026-12-26-4",
+      "tag": "ISB",
       "kind": "news",
-      "title": "Uneven block sizes make square-root decomposition 1.5x faster",
-      "why": "Shrinking blocks near the array's edges cuts query cost from about 3 root n to 2 root n, with no slower updates.",
-      "url": "https://codeforces.com/blog/entry/158794",
-      "source": "Codeforces (BLOBVISGOD)"
+      "title": "Telling yourself 'I'm excited,' not 'I'm calm,' lifts performance under pressure",
+      "why": "A Harvard study found reframing pre-task anxiety as excitement raised scores on speeches and math tests.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
+      "source": "APA, citing Journal of Experimental Psychology: General"
     },
     {
-      "id": "2026-12-25-5",
+      "id": "2026-12-26-5",
       "tag": "Tools",
       "kind": "news",
-      "title": "systemd can now allow-list exactly which io_uring calls a service makes",
-      "why": "The new IOUringFilter= setting locks down a service's async I/O surface, handy against newer io_uring exploits.",
-      "url": "https://www.phoronix.com/news/systemd-263",
+      "title": "A tiny ESP32 keyboard gadget turns Claude's approval prompts into a pet",
+      "why": "Claude Desktop Buddy shows session mood on a small screen and lets you approve tool calls with a keypress.",
+      "url": "https://github.com/y88huang/claude-desktop-buddy-cardputer",
+      "source": "GitHub (y88huang, fork of Anthropic's claude-desktop-buddy)"
+    },
+    {
+      "id": "2026-12-26-6",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A desktop robot arm now says yes or no to Claude's tool calls for you",
+      "why": "myPalletizer Buddy wires Claude Code's permission hooks to a 4-axis arm and an ESP32 button over BLE.",
+      "url": "https://www.hackster.io/Elephant-Robotics-Official/mypalletizer-buddy-a-hardware-in-the-loop-ai-agent-77bfdb",
+      "source": "Hackster.io (Elephant Robotics)"
+    },
+    {
+      "id": "2026-12-26-7",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A new linker links Chromium on Windows up to five times faster",
+      "why": "Mold 3.1 now runs on macOS and Windows too, so swapping your linker is a free, drop-in build-speed win.",
+      "url": "https://phoronix.com/news/Mold-3.1-Linker",
       "source": "Phoronix"
     },
     {
-      "id": "2026-12-25-6",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A RISC-V chip's spare video input now powers a sharper RTL-SDR rival",
-      "why": "SDR32 swaps the usual FPGA for a dual-core RISC-V MCU's parallel video port, doubling SDR bandwidth to 20 MHz.",
-      "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-25-7",
+      "id": "2026-12-26-8",
       "tag": "Research",
       "kind": "news",
-      "title": "Batching, then fusing, then vectorizing cut one query another 10x",
-      "why": "A from-scratch Postgres-in-Rust demo shows exactly how batching, operator fusion and SIMD each strip off real time.",
-      "url": "https://malisper.me/how-we-made-postgres-hundreds-of-times-faster-the-query-engine/",
-      "source": "malisper.me"
+      "title": "Turn the inner loop of your brute force into one hashmap lookup",
+      "why": "A clean walkthrough of the prefix-sum-plus-hashmap trick behind most O(n) subarray-sum problems.",
+      "url": "https://codeforces.com/blog/entry/159900",
+      "source": "Codeforces (Ahmad_Shahzad)"
     },
     {
-      "id": "2026-12-25-8",
+      "id": "2026-12-26-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "early",
-      "title": "Attention flips on a 7-10 Hz rhythm, and distractions slip in on the dips",
-      "why": "You can't time the vulnerable window, so cut distractors outright, phone away and tabs closed, during study blocks.",
-      "url": "https://www.urmc.rochester.edu/news/publications/neuroscience/frequently-distracted",
-      "source": "University of Rochester Medical Center, citing PLOS Biology"
+      "title": "A 12-week trial found creatine added lean mass even without a gym plan",
+      "why": "Small, partly non-randomized study in 45-65 year-olds - a supportive data point, not proof it works alone.",
+      "url": "https://sciencedaily.com/releases/2026/12/261212222006.htm",
+      "source": "J Int Soc Sports Nutrition, via ScienceDaily"
     },
     {
-      "id": "2026-12-25-9",
+      "id": "2026-12-26-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "Protein supplements add just a few kg to lifts, mostly in the first 12 weeks",
-      "why": "A 23-trial review found the edge fades on longer blocks, so food-first protein plus consistent training still leads.",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13710401",
-      "source": "Frontiers in Nutrition, via PMC"
-    },
-    {
-      "id": "2026-12-25-10",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "Flipkart's CEO exit shows how a parent company can set the terms",
-      "why": "Walmart delayed the IPO over profitability and a kickback probe, a real case of investor leverage worth citing in the room.",
-      "url": "https://inc42.com/features/newsmakers-of-2026-their-big-moves-and-bold-bets-defined-the-year/",
-      "source": "Inc42"
+      "evidence": "early",
+      "title": "One short night of sleep cut how long lifters could hold a muscle contraction",
+      "why": "EEG in 35 trainees found sleep loss weakened brain-to-muscle signal coordination, not the muscle itself.",
+      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
+      "source": "International Journal of Psychophysiology, via PsyPost"
     }
   ]
 }
