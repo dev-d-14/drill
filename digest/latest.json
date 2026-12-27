@@ -1,97 +1,108 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "id": "2026-12-26-1",
+      "id": "2026-12-27-1",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A $2 chip blocks 140,000 ad domains by hashing, not string matching",
+      "why": "This ESP32/ESP8266 Pi-hole alternative stores a 40-bit hash per domain, fitting a huge blocklist into a sliver of flash.",
+      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+      "source": "Hackaday"
+    },
+    {
+      "id": "2026-12-27-2",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Two hobby projects now boot real macOS 27 on a Raspberry Pi 5",
+      "why": "Project Malum and Pectin write custom Metal GPU drivers and a translated kernelcache - no emulation, just a wild one-command Hackintosh.",
+      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+      "source": "Tom's Hardware"
+    },
+    {
+      "id": "2026-12-27-3",
       "tag": "AI",
       "kind": "news",
-      "title": "A space-bound neural net learns to notice and repair its own flipped bits",
-      "why": "Projection Healing trains models to flag and fix radiation-flipped weight bits live, no backup chip needed.",
-      "url": "https://arxiv.org/pdf/2610.27621",
-      "source": "arXiv (Ma & Bloom, UC Berkeley)"
+      "title": "A training-free trick speeds up AI agents by reusing hidden states",
+      "why": "Oilbird drafts repeated tool-call text from stored hidden states instead of exact-text matches, beating older speculative-decoding tricks.",
+      "url": "https://arxiv.org/pdf/2608.03839",
+      "source": "arXiv (Jin et al., JAIST)"
     },
     {
-      "id": "2026-12-26-2",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Swapping a straight quote for a curly one flipped an AI-detector's verdict",
-      "why": "A 3-month teardown shows Pangram's AI score swinging wildly on typos, dates, and copy-paste formatting.",
-      "url": "https://explainx.ai/blog/xda-conway-pangram-false-positives-three-month-investigation-1-in-10000-claimed-vs-verified-december-2026",
-      "source": "XDA Developers, via explainx.ai"
-    },
-    {
-      "id": "2026-12-26-3",
+      "id": "2026-12-27-4",
       "tag": "Research",
       "kind": "news",
-      "title": "A fake 'nix-update' service quietly ran a tunneling backdoor for days",
-      "why": "A NixOS user's forensic teardown of a disguised systemd timer is a reminder to watch unmanaged user units.",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "source": "NixOS Discourse"
+      "title": "A clever bitmap trie makes internet routing-table lookups absurdly fast",
+      "why": "BART's popcount-compressed trie resolves a full routing table in about 30ns - the longest-prefix-match idea that shows up in interviews.",
+      "url": "https://github.com/gaissmai/bart",
+      "source": "GitHub (gaissmai/bart)"
     },
     {
-      "id": "2026-12-26-4",
-      "tag": "ISB",
+      "id": "2026-12-27-5",
+      "tag": "Research",
       "kind": "news",
-      "title": "Telling yourself 'I'm excited,' not 'I'm calm,' lifts performance under pressure",
-      "why": "A Harvard study found reframing pre-task anxiety as excitement raised scores on speeches and math tests.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "APA, citing Journal of Experimental Psychology: General"
+      "title": "One console bug let Proxmox container users become host root",
+      "why": "CVE-2026-157312 (CVSS 9.9) shows how one integer overflow in a console helper can blow straight through a VM/container boundary.",
+      "url": "https://securityonline.info/proxmox-ve-vulnerability-cve-2026-157312/",
+      "source": "SecurityOnline.info"
     },
     {
-      "id": "2026-12-26-5",
+      "id": "2026-12-27-6",
       "tag": "Tools",
       "kind": "news",
-      "title": "A tiny ESP32 keyboard gadget turns Claude's approval prompts into a pet",
-      "why": "Claude Desktop Buddy shows session mood on a small screen and lets you approve tool calls with a keypress.",
-      "url": "https://github.com/y88huang/claude-desktop-buddy-cardputer",
-      "source": "GitHub (y88huang, fork of Anthropic's claude-desktop-buddy)"
-    },
-    {
-      "id": "2026-12-26-6",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A desktop robot arm now says yes or no to Claude's tool calls for you",
-      "why": "myPalletizer Buddy wires Claude Code's permission hooks to a 4-axis arm and an ESP32 button over BLE.",
-      "url": "https://www.hackster.io/Elephant-Robotics-Official/mypalletizer-buddy-a-hardware-in-the-loop-ai-agent-77bfdb",
-      "source": "Hackster.io (Elephant Robotics)"
-    },
-    {
-      "id": "2026-12-26-7",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A new linker links Chromium on Windows up to five times faster",
-      "why": "Mold 3.1 now runs on macOS and Windows too, so swapping your linker is a free, drop-in build-speed win.",
-      "url": "https://phoronix.com/news/Mold-3.1-Linker",
+      "title": "A month of Linux updates made some apps faster and others slower",
+      "why": "Phoronix's before/after test pins real wins (Python, Firefox) and regressions (OpenSSL, compiles) to specific kernel and toolchain updates.",
+      "url": "https://www.phoronix.com/review/cachyos-december-2026",
       "source": "Phoronix"
     },
     {
-      "id": "2026-12-26-8",
-      "tag": "Research",
+      "id": "2026-12-27-7",
+      "tag": "Tools",
       "kind": "news",
-      "title": "Turn the inner loop of your brute force into one hashmap lookup",
-      "why": "A clean walkthrough of the prefix-sum-plus-hashmap trick behind most O(n) subarray-sum problems.",
-      "url": "https://codeforces.com/blog/entry/159900",
-      "source": "Codeforces (Ahmad_Shahzad)"
+      "title": "Linux 7.4 adds a TCP mode built to feel snappier on phone networks",
+      "why": "ROCCET backs off before loss by watching RTT and ACK rate - worth trying if tethering or mobile data ever feels laggy.",
+      "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/",
+      "source": "CNX Software"
     },
     {
-      "id": "2026-12-26-9",
+      "id": "2026-12-27-8",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "How a distant-second stock exchange's share jumped from 0.1% to 26%",
+      "why": "BSE's derivatives relaunch and platform push against NSE is sharp material for an interviewer's 'walk me through a turnaround' question.",
+      "url": "https://indianmasterminds.com/feature-stories-on-bureaucrats-changemakers/bse-transformation-under-s-ramamurthy-261736/",
+      "source": "Indian Masterminds"
+    },
+    {
+      "id": "2026-12-27-9",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A 23,000-person study ties short sleep and heavy napping to brain aging",
+      "why": "Sleeping under 7 hours or napping often tracked with more brain lesions on MRI - keep a steady 7-9 hour schedule, especially before exams.",
+      "url": "https://doi.org/10.1002/alz.71457",
+      "source": "Alzheimer's & Dementia (Ally et al., Univ. of Arizona)"
+    },
+    {
+      "id": "2026-12-27-10",
       "tag": "Science",
       "kind": "science",
       "evidence": "early",
-      "title": "A 12-week trial found creatine added lean mass even without a gym plan",
-      "why": "Small, partly non-randomized study in 45-65 year-olds - a supportive data point, not proof it works alone.",
-      "url": "https://sciencedaily.com/releases/2026/12/261212222006.htm",
-      "source": "J Int Soc Sports Nutrition, via ScienceDaily"
-    },
-    {
-      "id": "2026-12-26-10",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "early",
-      "title": "One short night of sleep cut how long lifters could hold a muscle contraction",
-      "why": "EEG in 35 trainees found sleep loss weakened brain-to-muscle signal coordination, not the muscle itself.",
-      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
-      "source": "International Journal of Psychophysiology, via PsyPost"
+      "title": "A hypothalamus circuit turns out to be required for endurance gains",
+      "why": "Silencing these neurons stalled mice's endurance gains entirely - early animal evidence, with the training-style takeaway still unproven.",
+      "url": "https://doi.org/10.1016/j.neuron.2025.12.033",
+      "source": "Neuron (Kindel, Post et al., UPenn)"
     }
-  ]
+  ],
+  "drill": {
+    "q": "Which claim in item 10 is the weakest?",
+    "options": [
+      "That silencing the hypothalamus neurons stalled endurance gains in mice",
+      "That stimulating the same neurons boosted endurance beyond training alone",
+      "That consistency, not single hard sessions, is what builds this adaptation",
+      "That the circuit sits in the ventromedial hypothalamus"
+    ],
+    "answer": 2,
+    "why": "The study directly tested silencing and stimulating the circuit, but never compared consistent versus sporadic training - so the 'consistency matters' takeaway is the write-up's own inference, not a tested result."
+  }
 }
