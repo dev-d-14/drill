@@ -1,108 +1,97 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "id": "2026-12-27-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A $2 chip blocks 140,000 ad domains by hashing, not string matching",
-      "why": "This ESP32/ESP8266 Pi-hole alternative stores a 40-bit hash per domain, fitting a huge blocklist into a sliver of flash.",
-      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2026-12-27-2",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Two hobby projects now boot real macOS 27 on a Raspberry Pi 5",
-      "why": "Project Malum and Pectin write custom Metal GPU drivers and a translated kernelcache - no emulation, just a wild one-command Hackintosh.",
-      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-      "source": "Tom's Hardware"
-    },
-    {
-      "id": "2026-12-27-3",
+      "id": "2026-12-28-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A training-free trick speeds up AI agents by reusing hidden states",
-      "why": "Oilbird drafts repeated tool-call text from stored hidden states instead of exact-text matches, beating older speculative-decoding tricks.",
-      "url": "https://arxiv.org/pdf/2608.03839",
-      "source": "arXiv (Jin et al., JAIST)"
+      "title": "An AI agent repairs broken vision models by editing their raw weights",
+      "why": "Weights2Fix has an agent (built on Claude) hand-edit segmentation nets with zero gradients, fixing 73% of damaged ones outright.",
+      "url": "https://arxiv.org/abs/2612.05434",
+      "source": "arXiv (Ajmal, Asadi Shamsabadi, Shen, Dias-da-Costa; Univ. of Sydney)"
     },
     {
-      "id": "2026-12-27-4",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A clever bitmap trie makes internet routing-table lookups absurdly fast",
-      "why": "BART's popcount-compressed trie resolves a full routing table in about 30ns - the longest-prefix-match idea that shows up in interviews.",
-      "url": "https://github.com/gaissmai/bart",
-      "source": "GitHub (gaissmai/bart)"
-    },
-    {
-      "id": "2026-12-27-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "One console bug let Proxmox container users become host root",
-      "why": "CVE-2026-157312 (CVSS 9.9) shows how one integer overflow in a console helper can blow straight through a VM/container boundary.",
-      "url": "https://securityonline.info/proxmox-ve-vulnerability-cve-2026-157312/",
-      "source": "SecurityOnline.info"
-    },
-    {
-      "id": "2026-12-27-6",
+      "id": "2026-12-28-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A month of Linux updates made some apps faster and others slower",
-      "why": "Phoronix's before/after test pins real wins (Python, Firefox) and regressions (OpenSSL, compiles) to specific kernel and toolchain updates.",
-      "url": "https://www.phoronix.com/review/cachyos-december-2026",
+      "title": "A hobbyist and Claude Code built a real first-person 3D game for a C64",
+      "why": "LEST pushes an unmodified 1982 Commodore 64 to render 3D in character mode - the repo is a masterclass in hand-tuned 6502 tricks.",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "GitHub (needlestack/lest-c64)"
+    },
+    {
+      "id": "2026-12-28-3",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Two $5 ESP32 boards turn Wi-Fi signal drops into an invisible tripwire",
+      "why": "Fresnel Guard reads RSSI dips and CSI subcarrier shifts to tell a crossing from nearby motion - a fun weekend sensor build.",
+      "url": "https://www.xda-developers.com/this-esp32-project-uses-two-boards-wi-fi-signals-as-an-invisible-tripwire/",
+      "source": "XDA Developers"
+    },
+    {
+      "id": "2026-12-28-4",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A Drupal API bug turns access checks into a yes/no oracle for hidden data",
+      "why": "Mismatched AND conditions on multi-value fields let anonymous filters probe unpublished content row by row - a sharp access-control lesson.",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-drupal-jsonapi-access-bypass-eol-20261218/",
+      "source": "Cloud Security Alliance Research"
+    },
+    {
+      "id": "2026-12-28-5",
+      "tag": "Research",
+      "kind": "news",
+      "title": "A 'kinetic' segment tree keeps winning values updated as time moves",
+      "why": "Each node tracks when its answer will next change, giving near O(log^2 n) updates - the trick behind several hard CF problems.",
+      "url": "https://codeforces.com/blog/entry/130415",
+      "source": "Codeforces (translation of ko_osaga's article)"
+    },
+    {
+      "id": "2026-12-28-6",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Chain zoxide, fzf and tmux so you never retype a server path again",
+      "why": "Jump to any remembered folder, fuzzy-search the rest, and auto-open a named tmux session that survives a dropped SSH connection.",
+      "url": "https://www.howtogeek.com/forget-cd-and-ctrlr-zoxide-fzf-and-tmux-end-retyped-paths-and-lost-ssh-sessions/",
+      "source": "How-To Geek"
+    },
+    {
+      "id": "2026-12-28-7",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "systemd 263 ships its first Rust code and a 1.7x faster journalctl",
+      "why": "Rust now compiles into systemd's leaf tools, and large journal reads got noticeably quicker - worth knowing before your next distro bump.",
+      "url": "https://www.phoronix.com/news/systemd-263",
       "source": "Phoronix"
     },
     {
-      "id": "2026-12-27-7",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Linux 7.4 adds a TCP mode built to feel snappier on phone networks",
-      "why": "ROCCET backs off before loss by watching RTT and ACK rate - worth trying if tethering or mobile data ever feels laggy.",
-      "url": "https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/",
-      "source": "CNX Software"
-    },
-    {
-      "id": "2026-12-27-8",
+      "id": "2026-12-28-8",
       "tag": "ISB",
       "kind": "news",
-      "title": "How a distant-second stock exchange's share jumped from 0.1% to 26%",
-      "why": "BSE's derivatives relaunch and platform push against NSE is sharp material for an interviewer's 'walk me through a turnaround' question.",
-      "url": "https://indianmasterminds.com/feature-stories-on-bureaucrats-changemakers/bse-transformation-under-s-ramamurthy-261736/",
-      "source": "Indian Masterminds"
+      "title": "Saying 'I'm excited' beats 'calm down' right before a high-pressure interview",
+      "why": "Reframing nerves as excitement (not suppressing them) raised speech, math and performance scores in real experiments - usable in the room.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
+      "source": "Journal of Experimental Psychology: General (Brooks, Harvard Business School)"
     },
     {
-      "id": "2026-12-27-9",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A 23,000-person study ties short sleep and heavy napping to brain aging",
-      "why": "Sleeping under 7 hours or napping often tracked with more brain lesions on MRI - keep a steady 7-9 hour schedule, especially before exams.",
-      "url": "https://doi.org/10.1002/alz.71457",
-      "source": "Alzheimer's & Dementia (Ally et al., Univ. of Arizona)"
-    },
-    {
-      "id": "2026-12-27-10",
+      "id": "2026-12-28-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "early",
-      "title": "A hypothalamus circuit turns out to be required for endurance gains",
-      "why": "Silencing these neurons stalled mice's endurance gains entirely - early animal evidence, with the training-style takeaway still unproven.",
-      "url": "https://doi.org/10.1016/j.neuron.2025.12.033",
-      "source": "Neuron (Kindel, Post et al., UPenn)"
+      "title": "A single creatine dose softened the mental hit from an all-nighter",
+      "why": "In a 29-person trial it eased sleep-deprivation drops in logic and reaction time - worth trying once before an exam crunch, not daily.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
+      "source": "Nutrients (Gordji-Nejad et al., Forschungszentrum Julich)"
+    },
+    {
+      "id": "2026-12-28-10",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "Sports scientists say 'Zone 2' should be defined by lactate, not age",
+      "why": "A 14-expert panel anchors easy-day training to ~1-2 mmol/L lactate or RPE 10 near your real threshold, not a generic %HRmax formula.",
+      "url": "https://journals.humankinetics.com/view/journals/ijspp/20/11/article-p1614.xml",
+      "source": "Int'l Journal of Sports Physiology and Performance (Sitko, Artetxe et al.)"
     }
-  ],
-  "drill": {
-    "q": "Which claim in item 10 is the weakest?",
-    "options": [
-      "That silencing the hypothalamus neurons stalled endurance gains in mice",
-      "That stimulating the same neurons boosted endurance beyond training alone",
-      "That consistency, not single hard sessions, is what builds this adaptation",
-      "That the circuit sits in the ventromedial hypothalamus"
-    ],
-    "answer": 2,
-    "why": "The study directly tested silencing and stimulating the circuit, but never compared consistent versus sporadic training - so the 'consistency matters' takeaway is the write-up's own inference, not a tested result."
-  }
+  ]
 }
