@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "id": "2026-12-28-1",
+      "id": "2026-12-29-1",
       "tag": "AI",
       "kind": "news",
-      "title": "An AI agent repairs broken vision models by editing their raw weights",
-      "why": "Weights2Fix has an agent (built on Claude) hand-edit segmentation nets with zero gradients, fixing 73% of damaged ones outright.",
-      "url": "https://arxiv.org/abs/2612.05434",
-      "source": "arXiv (Ajmal, Asadi Shamsabadi, Shen, Dias-da-Costa; Univ. of Sydney)"
+      "title": "An AI agent fine-tunes models and vetoes any metric it can't verify",
+      "why": "Its auditor blocks unverified metrics and falls back to baseline if tuning fails - steal that gating pattern for your own agents.",
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "source": "MarkTechPost (Google Research)"
     },
     {
-      "id": "2026-12-28-2",
+      "id": "2026-12-29-2",
       "tag": "Tools",
       "kind": "news",
-      "title": "A hobbyist and Claude Code built a real first-person 3D game for a C64",
-      "why": "LEST pushes an unmodified 1982 Commodore 64 to render 3D in character mode - the repo is a masterclass in hand-tuned 6502 tricks.",
-      "url": "https://github.com/needlestack/lest-c64",
-      "source": "GitHub (needlestack/lest-c64)"
+      "title": "A hacker turned the tiny CardputerZero into a hinged mini laptop",
+      "why": "Open 3D-print and PCB files add a tilting screen and magnetic swap-in modules - a solid clone-and-remix project for a free weekend.",
+      "url": "https://www.hackster.io/news/thinking-outside-the-cardputerzero-3a294aa4738b",
+      "source": "Hackster.io (Nick Bild, on Prokuon's TermZero)"
     },
     {
-      "id": "2026-12-28-3",
+      "id": "2026-12-29-3",
       "tag": "Tools",
       "kind": "news",
-      "title": "Two $5 ESP32 boards turn Wi-Fi signal drops into an invisible tripwire",
-      "why": "Fresnel Guard reads RSSI dips and CSI subcarrier shifts to tell a crossing from nearby motion - a fun weekend sensor build.",
-      "url": "https://www.xda-developers.com/this-esp32-project-uses-two-boards-wi-fi-signals-as-an-invisible-tripwire/",
-      "source": "XDA Developers"
+      "title": "A pocket gadget hunts hidden trackers, drones and radio signals at once",
+      "why": "Two ESP32 chips handle spectrum analysis, drone video and an encrypted mesh - a great reference build for RF and firmware projects.",
+      "url": "https://www.hackster.io/news/a-pocket-sized-counter-surveillance-tool-2bbaea1d0e92",
+      "source": "Hackster.io (Nick Bild, on Colonel Panic's OUI SPY Recon)"
     },
     {
-      "id": "2026-12-28-4",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A Drupal API bug turns access checks into a yes/no oracle for hidden data",
-      "why": "Mismatched AND conditions on multi-value fields let anonymous filters probe unpublished content row by row - a sharp access-control lesson.",
-      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-drupal-jsonapi-access-bypass-eol-20261218/",
-      "source": "Cloud Security Alliance Research"
-    },
-    {
-      "id": "2026-12-28-5",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A 'kinetic' segment tree keeps winning values updated as time moves",
-      "why": "Each node tracks when its answer will next change, giving near O(log^2 n) updates - the trick behind several hard CF problems.",
-      "url": "https://codeforces.com/blog/entry/130415",
-      "source": "Codeforces (translation of ko_osaga's article)"
-    },
-    {
-      "id": "2026-12-28-6",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Chain zoxide, fzf and tmux so you never retype a server path again",
-      "why": "Jump to any remembered folder, fuzzy-search the rest, and auto-open a named tmux session that survives a dropped SSH connection.",
-      "url": "https://www.howtogeek.com/forget-cd-and-ctrlr-zoxide-fzf-and-tmux-end-retyped-paths-and-lost-ssh-sessions/",
-      "source": "How-To Geek"
-    },
-    {
-      "id": "2026-12-28-7",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "systemd 263 ships its first Rust code and a 1.7x faster journalctl",
-      "why": "Rust now compiles into systemd's leaf tools, and large journal reads got noticeably quicker - worth knowing before your next distro bump.",
-      "url": "https://www.phoronix.com/news/systemd-263",
-      "source": "Phoronix"
-    },
-    {
-      "id": "2026-12-28-8",
+      "id": "2026-12-29-4",
       "tag": "ISB",
       "kind": "news",
-      "title": "Saying 'I'm excited' beats 'calm down' right before a high-pressure interview",
-      "why": "Reframing nerves as excitement (not suppressing them) raised speech, math and performance scores in real experiments - usable in the room.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "Journal of Experimental Psychology: General (Brooks, Harvard Business School)"
+      "title": "Five minutes of box breathing blunts the body's spike before a tough talk",
+      "why": "In a lab stress test it stopped the usual heart-rate, anxiety and cortisol-enzyme spike - do it right before you walk into the interview.",
+      "url": "https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/",
+      "source": "Comprehensive Psychoneuroendocrinology (McAllister et al., Texas State Univ.)"
     },
     {
-      "id": "2026-12-28-9",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "early",
-      "title": "A single creatine dose softened the mental hit from an all-nighter",
-      "why": "In a 29-person trial it eased sleep-deprivation drops in logic and reaction time - worth trying once before an exam crunch, not daily.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
-      "source": "Nutrients (Gordji-Nejad et al., Forschungszentrum Julich)"
-    },
-    {
-      "id": "2026-12-28-10",
+      "id": "2026-12-29-5",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "Sports scientists say 'Zone 2' should be defined by lactate, not age",
-      "why": "A 14-expert panel anchors easy-day training to ~1-2 mmol/L lactate or RPE 10 near your real threshold, not a generic %HRmax formula.",
-      "url": "https://journals.humankinetics.com/view/journals/ijspp/20/11/article-p1614.xml",
-      "source": "Int'l Journal of Sports Physiology and Performance (Sitko, Artetxe et al.)"
+      "title": "A 20-minute bike ride protects memory about as well as a 90-minute nap",
+      "why": "After 30 hours awake, exercise and a nap both beat no intervention by ~22% recall - a short workout can substitute for sleep in a pinch.",
+      "url": "https://scitechdaily.com/scientists-discover-exercise-can-match-one-key-benefit-of-sleep-for-the-brain/",
+      "source": "PNAS (Lotlikar, Roig et al., McGill University)"
+    },
+    {
+      "id": "2026-12-29-6",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "Creatine added strength and lean mass on top of a real training plan",
+      "why": "In a 12-week trial, creatine users who also trained and dieted gained more muscle and lost more fat than training alone did.",
+      "url": "https://sciencedaily.com/releases/2026/12/261212222006.htm",
+      "source": "Journal of the Int'l Society of Sports Nutrition (Kreider et al., Texas A&M)"
+    },
+    {
+      "id": "2026-12-29-7",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Turn a 'minimize X' problem into a yes/no question you can binary search",
+      "why": "When feasibility only gets easier as X grows, binary search the smallest working X and check each guess greedily - a reliable contest move.",
+      "url": "https://thelinuxcode.com/tips-tricks-for-competitive-programming-in-2026-a-practical-playbook/",
+      "source": "TheLinuxCode (competitive programming playbook)"
+    },
+    {
+      "id": "2026-12-29-8",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A newer io_uring mode lets the network card write straight into your program",
+      "why": "Zero-copy receive with provided buffers skips the usual kernel-to-userspace copy - worth knowing for high-throughput servers.",
+      "url": "https://devbytes.co.in/news/utilize-io-uring-for-faster-low-latency-networking-on-linux",
+      "source": "DevBytes"
+    },
+    {
+      "id": "2026-12-29-9",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Early Linux 7.5 tests show gains from the scheduler, not the graphics driver",
+      "why": "Micro-benchmarks and even light games sped up on new kernel code, hinting the scheduler - not AMD's GPU driver - is doing the work.",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+      "source": "Phoronix (Michael Larabel)"
+    },
+    {
+      "id": "2026-12-29-10",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Researchers keep shaving the exponent off the oldest shortest-path problem",
+      "why": "A new sampling idea beats 50-year-old Bellman-Ford on graphs with negative edges - the 'hop distance' concept behind it is worth knowing.",
+      "url": "https://www.cs.purdue.edu/news/articles/2025/purdue-researchers-advance-classic-graph-algorithms-problem-with-concise-approach.html",
+      "source": "Purdue University (Huang, Jin & Quanrud)"
     }
   ]
 }
