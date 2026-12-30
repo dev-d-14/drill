@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
-      "id": "2026-12-29-1",
+      "id": "2026-12-30-1",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A phone app turns table hockey into live-commentated ESPN-style broadcasts",
+      "why": "Vision plus a tiny CNN plus pre-rendered AI voice clips beat a live LLM for real-time commentary - a fun stack worth copying.",
+      "url": "https://zeli.app/story/51035762",
+      "source": "Zeli (summarizing simedw's TinyRink project)"
+    },
+    {
+      "id": "2026-12-30-2",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Two ESP32s and an SDR dongle gave a dumb awning smart-home superpowers",
+      "why": "Capture a remote's 433MHz code, replay it from an ESP32, then add a laser sensor for feedback - works on most RF-remote gadgets.",
+      "url": "https://www.hackster.io/news/throwing-shade-with-an-esp32-26263806f5b4",
+      "source": "Hackster.io (Nick Bild, on Soren Makes Sense's build)"
+    },
+    {
+      "id": "2026-12-30-3",
       "tag": "AI",
       "kind": "news",
-      "title": "An AI agent fine-tunes models and vetoes any metric it can't verify",
-      "why": "Its auditor blocks unverified metrics and falls back to baseline if tuning fails - steal that gating pattern for your own agents.",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "source": "MarkTechPost (Google Research)"
+      "title": "An AI assistant found GCC compiler bugs hiding in 15-year-old AMD chips",
+      "why": "Asking an LLM to hunt for missed GCC vectorization bugs led to patches with up to 6.5x gains - a workflow worth trying on your own code.",
+      "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
+      "source": "TechPowerUp"
     },
     {
-      "id": "2026-12-29-2",
-      "tag": "Tools",
+      "id": "2026-12-30-4",
+      "tag": "India",
       "kind": "news",
-      "title": "A hacker turned the tiny CardputerZero into a hinged mini laptop",
-      "why": "Open 3D-print and PCB files add a tilting screen and magnetic swap-in modules - a solid clone-and-remix project for a free weekend.",
-      "url": "https://www.hackster.io/news/thinking-outside-the-cardputerzero-3a294aa4738b",
-      "source": "Hackster.io (Nick Bild, on Prokuon's TermZero)"
+      "title": "IISc squeezed an 80,000-electron physics simulation onto an exascale machine",
+      "why": "A reworked eigensolver, mixed precision, and 4-6x less inter-GPU traffic let this sim handle vastly more electrons than before.",
+      "url": "https://indianmasterminds.com/news/iisc-bengaluru-researchers-exascale-computing-breakthrough-261556/",
+      "source": "Indian Masterminds (IISc Bengaluru, with Michigan & Argonne)"
     },
     {
-      "id": "2026-12-29-3",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A pocket gadget hunts hidden trackers, drones and radio signals at once",
-      "why": "Two ESP32 chips handle spectrum analysis, drone video and an encrypted mesh - a great reference build for RF and firmware projects.",
-      "url": "https://www.hackster.io/news/a-pocket-sized-counter-surveillance-tool-2bbaea1d0e92",
-      "source": "Hackster.io (Nick Bild, on Colonel Panic's OUI SPY Recon)"
+      "id": "2026-12-30-5",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "early",
+      "title": "A short night's sleep makes your brain quit a hard set before your muscles do",
+      "why": "Short sleep made lifters quit a hold early from reduced brain drive, not muscle fatigue - ease off max-effort sets after a bad night.",
+      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
+      "source": "International Journal of Psychophysiology (Zhu et al.)"
     },
     {
-      "id": "2026-12-29-4",
+      "id": "2026-12-30-6",
       "tag": "ISB",
       "kind": "news",
-      "title": "Five minutes of box breathing blunts the body's spike before a tough talk",
-      "why": "In a lab stress test it stopped the usual heart-rate, anxiety and cortisol-enzyme spike - do it right before you walk into the interview.",
-      "url": "https://www.psypost.org/brief-breathing-exercises-blunt-the-body-s-physical-reaction-to-acute-stress/",
-      "source": "Comprehensive Psychoneuroendocrinology (McAllister et al., Texas State Univ.)"
+      "title": "Before a high-stakes interview, say you're excited out loud, not calm",
+      "why": "In Harvard lab studies, saying 'I'm excited' beat trying to calm down on speeches, math and karaoke - reframe nerves, don't suppress them.",
+      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
+      "source": "Journal of Experimental Psychology: General (Brooks, Harvard Business School)"
     },
     {
-      "id": "2026-12-29-5",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "A 20-minute bike ride protects memory about as well as a 90-minute nap",
-      "why": "After 30 hours awake, exercise and a nap both beat no intervention by ~22% recall - a short workout can substitute for sleep in a pinch.",
-      "url": "https://scitechdaily.com/scientists-discover-exercise-can-match-one-key-benefit-of-sleep-for-the-brain/",
-      "source": "PNAS (Lotlikar, Roig et al., McGill University)"
-    },
-    {
-      "id": "2026-12-29-6",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "moderate",
-      "title": "Creatine added strength and lean mass on top of a real training plan",
-      "why": "In a 12-week trial, creatine users who also trained and dieted gained more muscle and lost more fat than training alone did.",
-      "url": "https://sciencedaily.com/releases/2026/12/261212222006.htm",
-      "source": "Journal of the Int'l Society of Sports Nutrition (Kreider et al., Texas A&M)"
-    },
-    {
-      "id": "2026-12-29-7",
-      "tag": "Research",
-      "kind": "news",
-      "title": "Turn a 'minimize X' problem into a yes/no question you can binary search",
-      "why": "When feasibility only gets easier as X grows, binary search the smallest working X and check each guess greedily - a reliable contest move.",
-      "url": "https://thelinuxcode.com/tips-tricks-for-competitive-programming-in-2026-a-practical-playbook/",
-      "source": "TheLinuxCode (competitive programming playbook)"
-    },
-    {
-      "id": "2026-12-29-8",
+      "id": "2026-12-30-7",
       "tag": "Tools",
       "kind": "news",
-      "title": "A newer io_uring mode lets the network card write straight into your program",
-      "why": "Zero-copy receive with provided buffers skips the usual kernel-to-userspace copy - worth knowing for high-throughput servers.",
-      "url": "https://devbytes.co.in/news/utilize-io-uring-for-faster-low-latency-networking-on-linux",
-      "source": "DevBytes"
-    },
-    {
-      "id": "2026-12-29-9",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Early Linux 7.5 tests show gains from the scheduler, not the graphics driver",
-      "why": "Micro-benchmarks and even light games sped up on new kernel code, hinting the scheduler - not AMD's GPU driver - is doing the work.",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+      "title": "A Microsoft engineer cut Linux boot time on big servers with 3 lines of code",
+      "why": "Skipping redundant workqueue updates during CPU bring-up nearly halved SMP init time on a 640-vCPU VM.",
+      "url": "https://phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
       "source": "Phoronix (Michael Larabel)"
     },
     {
-      "id": "2026-12-29-10",
+      "id": "2026-12-30-8",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A year of moderate strength training measurably slowed brain aging in a trial",
+      "why": "In a 309-person RCT, moderate and heavy lifting both cut brain-age estimates ~1-2 years after a year - consistency beat intensity.",
+      "url": "https://www.psypost.org/lifting-weights-can-slow-down-biological-brain-aging-in-older-adults/",
+      "source": "GeroScience (Gonzalez-Gomez, Ibanez et al.)"
+    },
+    {
+      "id": "2026-12-30-9",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "GNU Coreutils 9.13 makes wc, cut and tee dramatically faster",
+      "why": "wc -m counts characters up to 14x faster and cut -c up to 10x faster in UTF-8 - worth the upgrade before your next text job.",
+      "url": "https://linuxiac.com/gnu-coreutils-9-13-speeds-up-character-counting-by-up-to-14x/",
+      "source": "Linuxiac"
+    },
+    {
+      "id": "2026-12-30-10",
       "tag": "Research",
       "kind": "news",
-      "title": "Researchers keep shaving the exponent off the oldest shortest-path problem",
-      "why": "A new sampling idea beats 50-year-old Bellman-Ford on graphs with negative edges - the 'hop distance' concept behind it is worth knowing.",
-      "url": "https://www.cs.purdue.edu/news/articles/2025/purdue-researchers-advance-classic-graph-algorithms-problem-with-concise-approach.html",
-      "source": "Purdue University (Huang, Jin & Quanrud)"
+      "title": "A prefix-sum-plus-hashmap trick turns an O(n^2) subarray count into O(n)",
+      "why": "For 'count subarrays summing to k', hash prefix-sum frequencies instead of rechecking every pair - a staple contest speed-up.",
+      "url": "https://codeforces.com/blog/entry/159900",
+      "source": "Codeforces (Ahmad_Shahzad)"
     }
   ]
 }
