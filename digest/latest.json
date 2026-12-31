@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "id": "2026-12-30-1",
+      "id": "2026-12-31-1",
       "tag": "Tools",
       "kind": "news",
-      "title": "A phone app turns table hockey into live-commentated ESPN-style broadcasts",
-      "why": "Vision plus a tiny CNN plus pre-rendered AI voice clips beat a live LLM for real-time commentary - a fun stack worth copying.",
-      "url": "https://zeli.app/story/51035762",
-      "source": "Zeli (summarizing simedw's TinyRink project)"
+      "title": "A browser-only IDE builds and flashes STM32 firmware, no installs",
+      "why": "WebAssembly Clang compiles in-tab, WebUSB flashes over ST-Link, and an API lets Claude write and flash firmware itself.",
+      "url": "https://zeli.app/story/51056331",
+      "source": "Hacker News (EEVblog forum thread)"
     },
     {
-      "id": "2026-12-30-2",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Two ESP32s and an SDR dongle gave a dumb awning smart-home superpowers",
-      "why": "Capture a remote's 433MHz code, replay it from an ESP32, then add a laser sensor for feedback - works on most RF-remote gadgets.",
-      "url": "https://www.hackster.io/news/throwing-shade-with-an-esp32-26263806f5b4",
-      "source": "Hackster.io (Nick Bild, on Soren Makes Sense's build)"
-    },
-    {
-      "id": "2026-12-30-3",
+      "id": "2026-12-31-2",
       "tag": "AI",
       "kind": "news",
-      "title": "An AI assistant found GCC compiler bugs hiding in 15-year-old AMD chips",
-      "why": "Asking an LLM to hunt for missed GCC vectorization bugs led to patches with up to 6.5x gains - a workflow worth trying on your own code.",
-      "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
-      "source": "TechPowerUp"
+      "title": "A ski-rental rule tells AI agents exactly when to prune old context",
+      "why": "LazySweep prunes stale context once wasted cache cost equals a recompute, beating fixed schedules by 19% - try it in your agent harness.",
+      "url": "https://arxiv.org/abs/2612.28038",
+      "source": "arXiv (Jia, Chong et al., Peking University)"
     },
     {
-      "id": "2026-12-30-4",
-      "tag": "India",
-      "kind": "news",
-      "title": "IISc squeezed an 80,000-electron physics simulation onto an exascale machine",
-      "why": "A reworked eigensolver, mixed precision, and 4-6x less inter-GPU traffic let this sim handle vastly more electrons than before.",
-      "url": "https://indianmasterminds.com/news/iisc-bengaluru-researchers-exascale-computing-breakthrough-261556/",
-      "source": "Indian Masterminds (IISc Bengaluru, with Michigan & Argonne)"
-    },
-    {
-      "id": "2026-12-30-5",
-      "tag": "Science",
-      "kind": "science",
-      "evidence": "early",
-      "title": "A short night's sleep makes your brain quit a hard set before your muscles do",
-      "why": "Short sleep made lifters quit a hold early from reduced brain drive, not muscle fatigue - ease off max-effort sets after a bad night.",
-      "url": "https://www.psypost.org/how-sleep-loss-rewires-brain-networks-to-induce-premature-physical-exhaustion/",
-      "source": "International Journal of Psychophysiology (Zhu et al.)"
-    },
-    {
-      "id": "2026-12-30-6",
-      "tag": "ISB",
-      "kind": "news",
-      "title": "Before a high-stakes interview, say you're excited out loud, not calm",
-      "why": "In Harvard lab studies, saying 'I'm excited' beat trying to calm down on speeches, math and karaoke - reframe nerves, don't suppress them.",
-      "url": "https://www.apa.org/news/press/releases/2013/12/performance-anxiety",
-      "source": "Journal of Experimental Psychology: General (Brooks, Harvard Business School)"
-    },
-    {
-      "id": "2026-12-30-7",
+      "id": "2026-12-31-3",
       "tag": "Tools",
       "kind": "news",
-      "title": "A Microsoft engineer cut Linux boot time on big servers with 3 lines of code",
-      "why": "Skipping redundant workqueue updates during CPU bring-up nearly halved SMP init time on a 640-vCPU VM.",
-      "url": "https://phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
-      "source": "Phoronix (Michael Larabel)"
+      "title": "Tessera turns cheap ESP32 touch panels into Home Assistant dashboards",
+      "why": "Open-source ESPHome firmware plus a drag-and-drop editor needs no YAML or MQTT - flash a $20-40 panel and build your own smart-home screen.",
+      "url": "https://www.cnx-software.com/2026/11/23/tessera-open-source-dashboard-for-home-assistant-runs-on-esp32-touchscreen-devkits/",
+      "source": "CNX Software"
     },
     {
-      "id": "2026-12-30-8",
+      "id": "2026-12-31-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "nami installs nixpkgs' packages on Linux or Mac without touching Nix",
+      "why": "One declarative config pulls from nixpkgs, Flathub, Homebrew and the AUR with atomic rollback - Nix's package set, none of its language.",
+      "url": "https://zeli.app/story/51060641",
+      "source": "Hacker News (namios.dev)"
+    },
+    {
+      "id": "2026-12-31-5",
+      "tag": "Research",
+      "kind": "news",
+      "title": "Segment Tree Beats: the range-chmin trick a plain segment tree can't do",
+      "why": "Tracking each node's max and second-max bounds chmin/chmax updates to O(log n) amortized - a staple for hard Div.1 problems and interviews.",
+      "url": "https://mtuann.github.io/competitive-programming-cpp/topics/data-structures/segment-tree-beats/",
+      "source": "Competitive Programming in C++ (mtuann)"
+    },
+    {
+      "id": "2026-12-31-6",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "One miscounted pixel size let container users become root on Proxmox",
+      "why": "An integer overflow in spiceterm wrapped a 37-bit screen size into a tiny buffer - patch to 3.4.3 if you self-host Proxmox.",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "StepSecurity (CVE-2026-157312)"
+    },
+    {
+      "id": "2026-12-31-7",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Google is rewriting Bazel's build engine from Java to Rust, piece by piece",
+      "why": "Project Skymetal swaps in Rust behind flags while Java stays the reference, targeting 50%+ less memory and faster remote-cache builds.",
+      "url": "https://zeli.app/story/51052680",
+      "source": "Hacker News (bazelbuild/bazel issue 32824)"
+    },
+    {
+      "id": "2026-12-31-8",
+      "tag": "ISB",
+      "kind": "news",
+      "title": "In negotiation, offering a range can beat a single number - if done right",
+      "why": "Columbia found 'bolstering' ranges (your number, then a bolder one) beat flat offers and nearly halved impasses - useful in case rounds.",
+      "url": "https://business.columbia.edu/insights/chazen-global-insights/anchor-negotiation-two-points-may-be-better-one",
+      "source": "Columbia Business School (Ames & Mason)"
+    },
+    {
+      "id": "2026-12-31-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "A year of moderate strength training measurably slowed brain aging in a trial",
-      "why": "In a 309-person RCT, moderate and heavy lifting both cut brain-age estimates ~1-2 years after a year - consistency beat intensity.",
-      "url": "https://www.psypost.org/lifting-weights-can-slow-down-biological-brain-aging-in-older-adults/",
-      "source": "GeroScience (Gonzalez-Gomez, Ibanez et al.)"
+      "title": "On stressful days, racing thoughts - not a racing heart - wreck your sleep",
+      "why": "A sleep study found cognitive arousal, not heart rate, drives stress-linked sleep loss - a brain-dump beats deep breaths before bed.",
+      "url": "https://www.psypost.org/racing-thoughts-not-racing-hearts-link-daily-stress-to-poor-sleep/",
+      "source": "Journal of Sleep Research (Shaif, Massar, Ong et al., NUS), via PsyPost"
     },
     {
-      "id": "2026-12-30-9",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "GNU Coreutils 9.13 makes wc, cut and tee dramatically faster",
-      "why": "wc -m counts characters up to 14x faster and cut -c up to 10x faster in UTF-8 - worth the upgrade before your next text job.",
-      "url": "https://linuxiac.com/gnu-coreutils-9-13-speeds-up-character-counting-by-up-to-14x/",
-      "source": "Linuxiac"
-    },
-    {
-      "id": "2026-12-30-10",
-      "tag": "Research",
-      "kind": "news",
-      "title": "A prefix-sum-plus-hashmap trick turns an O(n^2) subarray count into O(n)",
-      "why": "For 'count subarrays summing to k', hash prefix-sum frequencies instead of rechecking every pair - a staple contest speed-up.",
-      "url": "https://codeforces.com/blog/entry/159900",
-      "source": "Codeforces (Ahmad_Shahzad)"
+      "id": "2026-12-31-10",
+      "tag": "Science",
+      "kind": "science",
+      "evidence": "moderate",
+      "title": "A single dose of creatine blunted the cognitive crash from an all-nighter",
+      "why": "A crossover trial found 0.2g/kg creatine cut sleep-deprived cognitive decline by up to 12% - worth trying before an all-nighter.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
+      "source": "Nutrients (Gordji-Nejad et al., Forschungszentrum Julich)"
     }
   ]
 }
