@@ -1,97 +1,97 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
-      "id": "2026-12-31-1",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A browser-only IDE builds and flashes STM32 firmware, no installs",
-      "why": "WebAssembly Clang compiles in-tab, WebUSB flashes over ST-Link, and an API lets Claude write and flash firmware itself.",
-      "url": "https://zeli.app/story/51056331",
-      "source": "Hacker News (EEVblog forum thread)"
-    },
-    {
-      "id": "2026-12-31-2",
+      "id": "2027-01-01-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A ski-rental rule tells AI agents exactly when to prune old context",
-      "why": "LazySweep prunes stale context once wasted cache cost equals a recompute, beating fixed schedules by 19% - try it in your agent harness.",
-      "url": "https://arxiv.org/abs/2612.28038",
-      "source": "arXiv (Jia, Chong et al., Peking University)"
+      "title": "A drafting model that trains itself on the fly speeds up any LLM 2-2.7x",
+      "why": "Learns a draft model live from the target LLM's own hidden states, no offline training - matches trained speculative decoders.",
+      "url": "https://arxiv.org/abs/2612.35758",
+      "source": "arXiv (Hammal, Zweigenbaum, Corro)"
     },
     {
-      "id": "2026-12-31-3",
+      "id": "2027-01-01-2",
+      "tag": "India",
+      "kind": "news",
+      "title": "An Indian quantum chip now decodes errors in 1.5 microseconds, not 60",
+      "why": "QpiAI's custom hardware decoder is about 40x faster than software on a 49-qubit surface code - decoding must outrun decoherence.",
+      "url": "https://indianstartupnews.com/isn-rewind/10-indian-startups-that-built-what-once-seemed-impossible-in-2026-12947593",
+      "source": "Indian Startup News"
+    },
+    {
+      "id": "2027-01-01-3",
       "tag": "Tools",
       "kind": "news",
-      "title": "Tessera turns cheap ESP32 touch panels into Home Assistant dashboards",
-      "why": "Open-source ESPHome firmware plus a drag-and-drop editor needs no YAML or MQTT - flash a $20-40 panel and build your own smart-home screen.",
-      "url": "https://www.cnx-software.com/2026/11/23/tessera-open-source-dashboard-for-home-assistant-runs-on-esp32-touchscreen-devkits/",
-      "source": "CNX Software"
+      "title": "A 254KB neural text-to-speech model runs fully offline on a $2 ESP32-C3",
+      "why": "Apache-2.0 weights plus code fit in less flash than classic eSpeak - a talking gadget you could flash together this weekend.",
+      "url": "https://letsdatascience.com/news/kanti-ai-releases-254-kb-open-source-neural-tts-for-microcon-8e5251a8",
+      "source": "Let's Data Science (Kanti AI release)"
     },
     {
-      "id": "2026-12-31-4",
+      "id": "2027-01-01-4",
       "tag": "Tools",
       "kind": "news",
-      "title": "nami installs nixpkgs' packages on Linux or Mac without touching Nix",
-      "why": "One declarative config pulls from nixpkgs, Flathub, Homebrew and the AUR with atomic rollback - Nix's package set, none of its language.",
-      "url": "https://zeli.app/story/51060641",
-      "source": "Hacker News (namios.dev)"
+      "title": "An ESP8266 ad-blocker packs 140,000 blocked domains into under 1MB of flash",
+      "why": "Sorted 40-bit hashes plus binary search squeeze a Pi-hole-sized blocklist onto a $3 chip, with room to spare.",
+      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+      "source": "Hackaday"
     },
     {
-      "id": "2026-12-31-5",
+      "id": "2027-01-01-5",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A 26-year-old locale-variable bug still hands out root on most Linux distros",
+      "why": "OUTPUT_CHARSET was never added to glibc's setuid-safe list - check your patch level, since su itself is the attack surface.",
+      "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
+      "source": "SiliconANGLE (Wakefield research, CVE-2026-136270)"
+    },
+    {
+      "id": "2027-01-01-6",
       "tag": "Research",
       "kind": "news",
-      "title": "Segment Tree Beats: the range-chmin trick a plain segment tree can't do",
-      "why": "Tracking each node's max and second-max bounds chmin/chmax updates to O(log n) amortized - a staple for hard Div.1 problems and interviews.",
-      "url": "https://mtuann.github.io/competitive-programming-cpp/topics/data-structures/segment-tree-beats/",
-      "source": "Competitive Programming in C++ (mtuann)"
+      "title": "The Li Chao tree answers line-query problems the convex hull trick can't",
+      "why": "When lines arrive out of slope order, this segment-tree-over-lines still answers min/max-at-x queries in O(log n).",
+      "url": "https://www.rwhendry.dev/blog/li-chao-tree",
+      "source": "rwhendry.dev"
     },
     {
-      "id": "2026-12-31-6",
-      "tag": "Tools",
+      "id": "2027-01-01-7",
+      "tag": "Research",
       "kind": "news",
-      "title": "One miscounted pixel size let container users become root on Proxmox",
-      "why": "An integer overflow in spiceterm wrapped a 37-bit screen size into a tiny buffer - patch to 3.4.3 if you self-host Proxmox.",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "StepSecurity (CVE-2026-157312)"
+      "title": "Dozens of China's passport-signing certificates turned out trivially breakable",
+      "why": "Primes too close together (Fermat's method) or shared across keys (GCD) cracked 58 RSA certs - textbook attacks, real stakes.",
+      "url": "https://techbytes.app/posts/insecure-rsa-keys-in-chinas-passport-issuing-certificates/",
+      "source": "Tech Bytes, summarizing Hanno Boeck's research"
     },
     {
-      "id": "2026-12-31-7",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "Google is rewriting Bazel's build engine from Java to Rust, piece by piece",
-      "why": "Project Skymetal swaps in Rust behind flags while Java stays the reference, targeting 50%+ less memory and faster remote-cache builds.",
-      "url": "https://zeli.app/story/51052680",
-      "source": "Hacker News (bazelbuild/bazel issue 32824)"
-    },
-    {
-      "id": "2026-12-31-8",
+      "id": "2027-01-01-8",
       "tag": "ISB",
       "kind": "news",
-      "title": "In negotiation, offering a range can beat a single number - if done right",
-      "why": "Columbia found 'bolstering' ranges (your number, then a bolder one) beat flat offers and nearly halved impasses - useful in case rounds.",
-      "url": "https://business.columbia.edu/insights/chazen-global-insights/anchor-negotiation-two-points-may-be-better-one",
-      "source": "Columbia Business School (Ames & Mason)"
+      "title": "Tata Sons' board backed an IPO its own controlling trust had fought all year",
+      "why": "A regulator's NBFC rule forced the listing question; the trust lost the board vote, then sued - ownership versus control, live.",
+      "url": "https://www.business-standard.com/companies/news/a-turbulent-year-for-tata-ambani-and-adani-emerge-as-winners-in-2026-126121800076_1.html",
+      "source": "Business Standard"
     },
     {
-      "id": "2026-12-31-9",
+      "id": "2027-01-01-9",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "On stressful days, racing thoughts - not a racing heart - wreck your sleep",
-      "why": "A sleep study found cognitive arousal, not heart rate, drives stress-linked sleep loss - a brain-dump beats deep breaths before bed.",
-      "url": "https://www.psypost.org/racing-thoughts-not-racing-hearts-link-daily-stress-to-poor-sleep/",
-      "source": "Journal of Sleep Research (Shaif, Massar, Ong et al., NUS), via PsyPost"
+      "title": "Short dopamine bursts distort your sense of time; sustained dopamine doesn't",
+      "why": "Steadier, sustained focus blocks may track time better than distraction-driven dopamine spikes - useful for timed practice runs.",
+      "url": "https://www.eurekalert.org/news-releases/1155653",
+      "source": "EurekAlert, via journal Brain (human DBS-surgery recordings)"
     },
     {
-      "id": "2026-12-31-10",
+      "id": "2027-01-01-10",
       "tag": "Science",
       "kind": "science",
       "evidence": "moderate",
-      "title": "A single dose of creatine blunted the cognitive crash from an all-nighter",
-      "why": "A crossover trial found 0.2g/kg creatine cut sleep-deprived cognitive decline by up to 12% - worth trying before an all-nighter.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42075005/",
-      "source": "Nutrients (Gordji-Nejad et al., Forschungszentrum Julich)"
+      "title": "Overtraining acidifies muscle, and that signal quietly ages other organs",
+      "why": "Mouse data: push past recovery and an acid-triggered signal tells skin, lung and heart to age faster - respect rest days.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126135/",
+      "source": "Cell Metabolism (Guo, Huang et al.)"
     }
   ]
 }
