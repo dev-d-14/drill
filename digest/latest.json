@@ -1,97 +1,97 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
-      "id": "2027-01-01-1",
+      "id": "2027-01-02-1",
       "tag": "AI",
       "kind": "news",
-      "title": "A drafting model that trains itself on the fly speeds up any LLM 2-2.7x",
-      "why": "Learns a draft model live from the target LLM's own hidden states, no offline training - matches trained speculative decoders.",
-      "url": "https://arxiv.org/abs/2612.35758",
-      "source": "arXiv (Hammal, Zweigenbaum, Corro)"
+      "title": "Agent Arena runs live randomized trials on real work to rank AI agents",
+      "why": "Randomly assigning agents to real tasks isolates model skill from harness tricks - and shows costs falling fast.",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "source": "arXiv (Agent Arena paper)"
     },
     {
-      "id": "2027-01-01-2",
+      "id": "2027-01-02-2",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "Two tiny neural nets replace all the code in five Game Boy-era games",
+      "why": "A world model predicts next frames; a separate policy plays inside it - on a $5 Pico 2, with zero game logic written by hand.",
+      "url": "https://www.electronicsforu.com/news/tiny-ais-dream-up-games-for-raspberry-pi-pico-to-play",
+      "source": "Electronics For U (tinyworldformer by SheepSeb)"
+    },
+    {
+      "id": "2027-01-02-3",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A desk companion rings a real bicycle bell when your AI agent needs you",
+      "why": "Claude Code hooks drive mood states on an ESP32 screen, and a servo-wound cam makes a real bell strike for errors or limits.",
+      "url": "https://community.element14.com/challenges-projects/element14-presents/project-videos/w/documents/72114/building-a-claude-inspired-monitor-companion-with-an-esp32-and-mechanical-bell",
+      "source": "element14 Presents"
+    },
+    {
+      "id": "2027-01-02-4",
+      "tag": "Tools",
+      "kind": "news",
+      "title": "A Vite dev server bug lets anyone on your network run code on your machine",
+      "why": "A backtick in one URL path escapes a generated module into child_process - check today if your dev server runs with --host.",
+      "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce",
+      "source": "StepSecurity (CVE-2026-140097)"
+    },
+    {
+      "id": "2027-01-02-5",
       "tag": "India",
       "kind": "news",
-      "title": "An Indian quantum chip now decodes errors in 1.5 microseconds, not 60",
-      "why": "QpiAI's custom hardware decoder is about 40x faster than software on a 49-qubit surface code - decoding must outrun decoherence.",
-      "url": "https://indianstartupnews.com/isn-rewind/10-indian-startups-that-built-what-once-seemed-impossible-in-2026-12947593",
-      "source": "Indian Startup News"
+      "title": "An Indian chip computes AI inference inside its own memory, not beside it",
+      "why": "optoML's 12nm design claims 5x the energy efficiency for drones and robots by skipping memory-to-compute round trips.",
+      "url": "https://www.dqindia.com/business-technologies/ten-chips-designed-in-india-unveiled-semicon-1-0-edge-ai-radar-wearables-12941429",
+      "source": "Dataquest"
     },
     {
-      "id": "2027-01-01-3",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A 254KB neural text-to-speech model runs fully offline on a $2 ESP32-C3",
-      "why": "Apache-2.0 weights plus code fit in less flash than classic eSpeak - a talking gadget you could flash together this weekend.",
-      "url": "https://letsdatascience.com/news/kanti-ai-releases-254-kb-open-source-neural-tts-for-microcon-8e5251a8",
-      "source": "Let's Data Science (Kanti AI release)"
-    },
-    {
-      "id": "2027-01-01-4",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "An ESP8266 ad-blocker packs 140,000 blocked domains into under 1MB of flash",
-      "why": "Sorted 40-bit hashes plus binary search squeeze a Pi-hole-sized blocklist onto a $3 chip, with room to spare.",
-      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
-      "source": "Hackaday"
-    },
-    {
-      "id": "2027-01-01-5",
-      "tag": "Tools",
-      "kind": "news",
-      "title": "A 26-year-old locale-variable bug still hands out root on most Linux distros",
-      "why": "OUTPUT_CHARSET was never added to glibc's setuid-safe list - check your patch level, since su itself is the attack surface.",
-      "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/",
-      "source": "SiliconANGLE (Wakefield research, CVE-2026-136270)"
-    },
-    {
-      "id": "2027-01-01-6",
+      "id": "2027-01-02-6",
       "tag": "Research",
       "kind": "news",
-      "title": "The Li Chao tree answers line-query problems the convex hull trick can't",
-      "why": "When lines arrive out of slope order, this segment-tree-over-lines still answers min/max-at-x queries in O(log n).",
-      "url": "https://www.rwhendry.dev/blog/li-chao-tree",
-      "source": "rwhendry.dev"
+      "title": "Skip Link-Cut Trees: an offline trick answers dynamic-forest path queries",
+      "why": "Split the timeline with a segment tree, compress each stable edge into an auxiliary forest, answer all queries in O(Q log Q).",
+      "url": "https://mirror.codeforces.com/topic/151625/en1",
+      "source": "Codeforces (community tutorial)"
     },
     {
-      "id": "2027-01-01-7",
-      "tag": "Research",
+      "id": "2027-01-02-7",
+      "tag": "Tools",
       "kind": "news",
-      "title": "Dozens of China's passport-signing certificates turned out trivially breakable",
-      "why": "Primes too close together (Fermat's method) or shared across keys (GCD) cracked 58 RSA certs - textbook attacks, real stakes.",
-      "url": "https://techbytes.app/posts/insecure-rsa-keys-in-chinas-passport-issuing-certificates/",
-      "source": "Tech Bytes, summarizing Hanno Boeck's research"
+      "title": "Linux can now write to Windows' ReFS drives, not just read them",
+      "why": "A community FUSE driver adds -o rw and a new mkfs.refs - try it on a disposable image first, since writes are still experimental.",
+      "url": "https://phoronix.com/news/Experimental-ReFS-Write-Linux",
+      "source": "Phoronix"
     },
     {
-      "id": "2027-01-01-8",
+      "id": "2027-01-02-8",
       "tag": "ISB",
       "kind": "news",
-      "title": "Tata Sons' board backed an IPO its own controlling trust had fought all year",
-      "why": "A regulator's NBFC rule forced the listing question; the trust lost the board vote, then sued - ownership versus control, live.",
-      "url": "https://www.business-standard.com/companies/news/a-turbulent-year-for-tata-ambani-and-adani-emerge-as-winners-in-2026-126121800076_1.html",
-      "source": "Business Standard"
+      "title": "Pausing before you answer can make you sound less sincere, study finds",
+      "why": "The effect was measured in everyday Q&A, not interviews - but answering promptly beats a long pause that reads as stalling.",
+      "url": "https://www.sciencedaily.com/releases/2021/02/210216092956.htm",
+      "source": "ScienceDaily, via Journal of Personality and Social Psychology (Ziano & Wang)"
     },
     {
-      "id": "2027-01-01-9",
+      "id": "2027-01-02-9",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "Short dopamine bursts distort your sense of time; sustained dopamine doesn't",
-      "why": "Steadier, sustained focus blocks may track time better than distraction-driven dopamine spikes - useful for timed practice runs.",
-      "url": "https://www.eurekalert.org/news-releases/1155653",
-      "source": "EurekAlert, via journal Brain (human DBS-surgery recordings)"
+      "evidence": "early",
+      "title": "Typing notes feels fine but taking them by hand anchors memory better",
+      "why": "Handwriting lit up sensorimotor-memory brain networks that typing left quiet - write by hand what you actually need to recall.",
+      "url": "https://www.psypost.org/still-jot-notes-by-hand-instead-of-typing-neuroscientists-tracked-what-it-does-to-your-brain/",
+      "source": "PsyPost, summarizing studies in J. Exp. Child Psychology and Frontiers in Psychology"
     },
     {
-      "id": "2027-01-01-10",
+      "id": "2027-01-02-10",
       "tag": "Science",
       "kind": "science",
-      "evidence": "moderate",
-      "title": "Overtraining acidifies muscle, and that signal quietly ages other organs",
-      "why": "Mouse data: push past recovery and an acid-triggered signal tells skin, lung and heart to age faster - respect rest days.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126135/",
-      "source": "Cell Metabolism (Guo, Huang et al.)"
+      "evidence": "early",
+      "title": "A meta-analysis finds no clear strength benefit to longer rest between sets",
+      "why": "21 trials gave mixed, low-certainty results - rest as long as your reps and load need, not a fixed longer timer.",
+      "url": "https://news-medical.net/news/20261209/Does-resting-longer-between-sets-really-make-you-stronger.aspx",
+      "source": "News-Medical, via Frontiers in Physiology"
     }
   ]
 }
